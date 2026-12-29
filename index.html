@@ -52,19 +52,7 @@
   .icon { background:none; border:none; font-size:20px; padding:4px 6px; color:var(--sub); }
   .meter { margin-top:8px; }
   .top { gap:8px; }
-  .qswitch { display:flex; margin-left:auto; background:var(--soft); border:1px solid var(--line); border-radius:999px; padding:2px; }
-  .qs { border:none; background:transparent; color:var(--sub); font-size:13px; font-weight:700; padding:7px 13px; border-radius:999px; touch-action:manipulation; }
-  .qs.on { background:var(--blue); color:#fff; }
   .tab { touch-action:manipulation; }
-  .meter-line { display:flex; justify-content:space-between; align-items:baseline; font-size:13px; color:var(--sub); }
-  .meter-line .big { font-size:22px; font-weight:700; color:var(--ink); }
-  .meter-line .big small { font-size:13px; font-weight:400; color:var(--sub); margin-left:2px; }
-  .alert { border:none; background:var(--red-soft); color:var(--red); font-weight:700; font-size:12px; padding:4px 9px; border-radius:999px; }
-  .blocks { display:flex; gap:3px; margin-top:6px; }
-  .blocks i { flex:1; height:12px; border-radius:3px; background:var(--soft); border:1px solid var(--line); }
-  .blocks i.on { background:var(--blue); border-color:var(--blue); }
-  .blocks i.full { background:var(--orange); border-color:var(--orange); }
-  .blocks.rest { font-size:12px; color:var(--faint); }
 
   /* ---- 下：タブ ---- */
   .tabs { position:fixed; left:0; right:0; bottom:0; z-index:6; height:var(--nav-h); display:flex; background:var(--card);
@@ -81,12 +69,6 @@
   .bad { background:var(--red-soft); color:var(--red); }
   .ok { color:var(--green); } .tight { color:var(--orange); } .over { color:var(--red); }
   h2.sec { font-size:14px; color:var(--sub); font-weight:700; margin:18px 4px 8px; }
-  .sum3 { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:12px; }
-  .sum { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px 8px; text-align:center; }
-  .sum .lb { font-size:12px; color:var(--sub); }
-  .sum .big { font-size:24px; font-weight:700; margin:2px 0; white-space:nowrap; }
-  .sum .big small, .meter-line .big small { font-size:12px; font-weight:700; margin:0 1px; }
-  .sum .st { font-size:12px; font-weight:700; }
   table { width:100%; border-collapse:collapse; font-size:13px; }
   th { text-align:right; color:var(--sub); font-weight:400; padding:6px 2px; border-bottom:1px solid var(--line); }
   td { text-align:right; padding:8px 2px; border-bottom:1px solid var(--line); }
@@ -216,17 +198,6 @@
   .same { flex:none; border:1px solid var(--line); background:var(--card); color:var(--sub); border-radius:999px; font-size:12px; padding:4px 9px; }
   .lbar { height:5px; background:var(--soft); border-radius:3px; overflow:hidden; margin-top:5px; max-width:240px; }
   .lbar i { display:block; height:100%; background:var(--blue); }
-  .pribar { display:flex; height:10px; border-radius:5px; overflow:hidden; gap:2px; margin:10px 0 4px; }
-  .pribar i { background:var(--pfg); }
-  .prirow { display:flex; align-items:center; gap:10px; padding:9px 0; border-bottom:1px solid var(--line); }
-  .prirow:last-child { border-bottom:none; }
-  .prirow .prio { width:72px; justify-content:flex-start; }
-  .prirow .main { flex:1; min-width:0; }
-  .prirow .lbar { max-width:none; margin-top:0; }
-  .prirow .lbar i { background:var(--pfg); }
-  .prinum { text-align:right; flex:none; min-width:76px; }
-  .prinum b { display:block; font-size:15px; }
-  .prinum span { font-size:11px; }
   .pathlink { display:flex; justify-content:space-between; align-items:center; gap:8px; width:100%; margin-top:7px; padding:7px 10px;
               border:1px dashed var(--line); border-radius:8px; background:transparent; color:var(--sub); font-size:12px; text-align:left; }
   .pathlink span { color:var(--blue); font-weight:700; white-space:nowrap; flex:none; }
@@ -238,23 +209,11 @@
   @keyframes jump { 0%, 40% { background:var(--orange-soft); } 100% { background:transparent; } }
   @media (prefers-reduced-motion: reduce) { .row.jump { animation:none; background:var(--orange-soft); } }
   .recurnote { margin-top:14px; padding:8px 10px; border-radius:8px; background:var(--blue-soft); color:var(--blue); font-size:13px; }
-  .everybtn { display:flex; align-items:flex-start; gap:10px; width:100%; text-align:left; margin-top:10px; padding:9px 11px;
-              border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--ink); }
-  .everybtn .box { width:20px; height:20px; flex:none; border:2px solid var(--faint); border-radius:5px; display:flex; align-items:center; justify-content:center; font-size:13px; color:#fff; }
-  .everybtn b { display:block; font-size:14px; }
-  .everybtn small { display:block; font-size:12px; color:var(--sub); margin-top:2px; }
-  .everybtn.on { border-color:var(--blue); background:var(--blue-soft); }
-  .everybtn.on .box { background:var(--blue); border-color:var(--blue); }
   .tmpl { border:1px solid var(--line); border-radius:10px; padding:4px 10px; margin-top:6px; }
   .trow { display:flex; align-items:center; gap:8px; padding:7px 0; border-bottom:1px solid var(--line); font-size:14px; }
   .trow:last-child { border-bottom:none; }
   .trow.sub { padding-left:16px; font-size:13px; }
   .trow .tn { flex:1; min-width:0; }
-  .overdue { margin-top:10px; border:1px solid var(--red); border-radius:12px; padding:6px 10px 2px; background:var(--red-soft); }
-  .warnbox { border-color:var(--orange); background:var(--orange-soft); }
-  .warnbox .ovhead { color:var(--orange); }
-  .ovhead { font-size:14px; font-weight:700; color:var(--red); padding:4px 0 2px; }
-  .overdue .row { border-bottom-color:color-mix(in srgb, var(--red) 25%, transparent); }
   .whorow { display:flex; align-items:center; gap:6px; margin-top:8px; }
   .whorow .chips { margin-top:0; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; }
   .whorow .chip { flex:none; }
@@ -265,40 +224,8 @@
   .answer { font-size:13px; color:var(--green); margin-top:4px; white-space:pre-wrap; }
   body.on-ask #fab { display:none; }
   .pill.people { background:#EDE7FB; color:#5B21B6; font-weight:700; }
-  .chip.whochip.on { background:var(--blue); border-color:var(--blue); color:#fff; font-weight:700; }
-  .chip.whochip.people.on { background:#6D28D9; border-color:#6D28D9; }
-  .whohead { font-size:13px; font-weight:700; color:var(--sub); margin:12px 0 2px; padding:6px 10px; border-radius:8px; background:var(--soft); }
-  .whohead.people { color:#5B21B6; background:#EDE7FB; }
-  .overdue .whohead { background:rgba(255,255,255,.55); }
   .pill.gap { background:var(--green-soft); color:var(--green); font-weight:700; }
-  .chip.whochip.gap.on { background:var(--w-gap); border-color:var(--w-gap); }
-  .whohead.gap { color:var(--green); background:var(--green-soft); }
   /* ---- タスク量のグラフ ---- */
-  .w-others { --wc:var(--w-others); } .w-self { --wc:var(--w-self); } .w-gap { --wc:var(--w-gap); }
-  .ctotal { display:flex; align-items:baseline; gap:6px; margin-top:10px; }
-  .ctotal b { font-size:22px; }
-  .stack { display:flex; gap:2px; height:14px; }
-  .stack.big { height:18px; margin-top:6px; }
-  .stack .sg { background:var(--wc); min-width:3px; position:relative; }
-  .stack .sg:first-child { border-radius:4px 0 0 4px; }
-  .stack .sg:last-child { border-radius:0 4px 4px 0; }
-  .stack .sg:only-child { border-radius:4px; }
-  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
-  .clegend { display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:8px; font-size:13px; color:var(--ink); }
-  .clegend span { display:inline-flex; align-items:center; gap:5px; }
-  .clegend span.zero { color:var(--faint); }
-  .clegend i { width:10px; height:10px; border-radius:3px; background:var(--wc); flex:none; }
-  .clegend b { margin-left:3px; }
-  .crow { display:flex; align-items:center; gap:8px; padding:6px 0; }
-  .crow .prio { width:68px; flex:none; }
-  .ctrack { flex:1; min-width:0; }
-  .cval { flex:none; min-width:72px; text-align:right; line-height:1.2; }
-  .cval b { display:block; font-size:14px; }
-  .cval span { font-size:11px; }
-  .ctable { margin-top:10px; font-size:13px; }
-  .ctable summary, .daychart summary { color:var(--blue); cursor:pointer; font-size:13px; font-weight:700; }
-  .ctable table { margin-top:6px; font-size:12px; }
-  .daychart { margin-top:12px; padding:8px 10px; border:1px solid var(--line); border-radius:10px; }
   .schedbtn { flex:none; align-self:center; display:flex; flex-direction:column; align-items:center; gap:1px; min-width:46px; padding:5px 6px;
               border:1px dashed var(--faint); border-radius:10px; background:var(--card); color:var(--sub); font-size:16px; line-height:1; touch-action:manipulation; }
   .schedbtn span { font-size:10px; font-weight:700; }
@@ -306,30 +233,13 @@
   .row.scheduled .nm { color:var(--sub); }
   .schedhead { font-size:13px; font-weight:700; color:var(--orange); background:var(--orange-soft); padding:7px 10px; border-radius:8px; margin-top:6px; }
   .schedhead.done { color:var(--green); background:var(--green-soft); }
-  .scheddone { margin-top:10px; border:1px solid var(--line); border-radius:10px; padding:6px 10px; }
-  .scheddone summary { font-size:13px; font-weight:700; color:var(--green); cursor:pointer; }
-  .unsched { display:block; width:100%; margin-top:8px; border:none; border-radius:8px; background:var(--orange-soft); color:var(--orange); font-size:12px; font-weight:700; padding:6px 10px; text-align:left; }
-  .chip.modechip.on { background:var(--blue); border-color:var(--blue); color:#fff; font-weight:700; }
-  .chip.modechip.bucket.on { background:var(--orange); border-color:var(--orange); }
-  .pill.bucketpill { background:var(--orange-soft); color:var(--orange); font-weight:700; }
   .bucketmark { flex:none; align-self:center; display:flex; flex-direction:column; align-items:center; gap:1px; min-width:46px; padding:5px 6px;
                 border-radius:10px; background:var(--orange-soft); color:var(--orange); font-size:16px; line-height:1; }
   .bucketmark span { font-size:10px; font-weight:700; }
-  .modebox { margin-top:10px; border:1px solid var(--line); border-radius:12px; padding:8px 10px 6px; }
-  .modebox.bucket { border-color:var(--orange); }
-  .modetitle { font-size:15px; font-weight:700; margin-bottom:2px; }
-  .buckettotal { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:4px; }
-  .buckettotal b { font-size:22px; margin-right:6px; }
-  .bucketbtn { flex:none; border:1px dashed var(--orange); background:var(--card); color:var(--orange); font-weight:700; font-size:13px; padding:8px 10px; border-radius:10px; }
-  .bucketbtn.on { border-style:solid; border-color:var(--green); background:var(--green-soft); color:var(--green); }
+  .pathtxt { display:block; border:0; background:transparent; padding:3px 0 0; margin:0; font-size:12px; color:var(--sub); text-align:left; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   .schedbtn.exp { border:1px solid var(--blue); background:var(--blue-soft); color:var(--blue); }
   .schedhead.exp { color:var(--blue); background:var(--blue-soft); margin-top:10px; }
-  .bucketbtn.exp { border-style:solid; border-color:var(--blue); background:var(--blue-soft); color:var(--blue); }
   .exportbtn { width:100%; margin-top:12px; min-height:48px; }
-  .outlookbtn { display:flex; justify-content:space-between; align-items:center; gap:8px; width:100%; margin-bottom:10px; padding:11px 14px;
-                border:1px solid var(--line); border-radius:12px; background:var(--card); color:var(--ink); text-align:left; }
-  .outlookbtn b { font-size:14px; flex:none; }
-  .outlookbtn span { font-size:12px; color:var(--orange); font-weight:700; text-align:right; }
   .outsum { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:10px; }
   .outsum div { background:var(--soft); border-radius:10px; padding:8px; text-align:center; }
   .outsum b { display:block; font-size:22px; }
@@ -350,35 +260,13 @@
   .cspan i.st { margin-left:0; border-radius:2px 0 0 2px; }
   .cspan i.en { margin-right:0; border-radius:0 2px 2px 0; }
   .cspan em { font-size:9px; font-style:normal; color:var(--sub); line-height:1; }
-  .spanrow { padding:8px 10px; margin-top:6px; border:1px solid var(--line); border-left:4px solid #5B8BD6; border-radius:10px; cursor:pointer; }
-  .spanrow .nm { font-weight:700; }
-  .spanrow .meta { display:flex; flex-wrap:wrap; gap:5px; margin-top:4px; }
-  .spanbar { height:4px; background:var(--soft); border-radius:2px; overflow:hidden; margin-bottom:6px; }
-  .spanbar i { display:block; height:100%; background:#5B8BD6; }
-  .ddhead { display:flex; justify-content:space-between; align-items:center; gap:8px; }
-  .ddhead b { font-size:16px; }
   #daydetail { scroll-margin-top:150px; }
   .pastrow { padding:7px 4px; font-size:14px; border-bottom:1px solid var(--line); }
   .pastrow.done { color:var(--green); }
-  .spanhead { cursor:pointer; }
-  .spanrow { cursor:default; }
-  .progline { display:flex; align-items:center; gap:8px; margin-top:8px; }
-  .progbar { position:relative; flex:1; height:10px; background:var(--soft); border-radius:5px; }
-  .progbar i { display:block; height:100%; background:#5B8BD6; border-radius:5px; }
-  .progbar b { position:absolute; top:-3px; width:2px; height:16px; background:var(--ink); opacity:.55; transform:translateX(-1px); }
-  .prognum { font-weight:700; font-size:15px; min-width:44px; text-align:right; }
-  .progctl { display:flex; align-items:center; gap:6px; margin-top:6px; flex-wrap:wrap; }
-  .progctl .muted { font-size:12px; flex:1; min-width:110px; }
-  .viewsw { display:flex; gap:6px; margin-top:8px; }
-  .viewsw button { flex:1; padding:9px 6px; border-radius:10px; border:1px solid var(--line); background:transparent; color:var(--sub); font-size:14px; font-weight:700; }
-  .viewsw button.on { background:var(--blue); border-color:var(--blue); color:#fff; }
-  .simplesum { margin-top:10px; font-size:15px; } .simplesum b { font-size:18px; }
-  .simplelist { margin-top:4px; }
   .focuscard { border:2px solid var(--orange); }
-  .fhead { display:flex; align-items:center; gap:8px; flex-wrap:wrap; } .fhead b { font-size:16px; } .fhead .fcount { margin-left:auto; }
+  .fhead { display:flex; align-items:center; gap:8px; flex-wrap:wrap; } .fhead b { font-size:16px; }
+  .focuscard { border-width:1px; } .frow { padding:6px 0; } .frow .nm { font-weight:600; font-size:15px; }
   .fadd { display:flex; gap:6px; margin-top:8px; } .fadd input { flex:1; margin:0; } .fadd .btn { width:auto; padding:0 16px; margin:0; }
-  .fcount { font-size:13px; font-weight:700; color:var(--orange); }
-  .fbar { height:6px; border-radius:3px; background:var(--orange-soft); margin:8px 0 2px; overflow:hidden; } .fbar i { display:block; height:100%; background:var(--orange); }
   .frow { display:flex; align-items:flex-start; gap:8px; padding:8px 0; border-bottom:1px solid var(--line); } .frow:last-of-type { border-bottom:0; }
   .frow .main { flex:1; min-width:0; } .frow .nm { font-weight:700; }
   .frow.isdone { opacity:.5; } .frow.isdone .nm { text-decoration:line-through; }
@@ -386,26 +274,10 @@
   .fx { border:0; background:transparent; color:var(--sub); font-size:20px; width:36px; height:36px; }
   .fleft { margin-top:8px; font-size:13px; } .fleft summary { color:var(--sub); cursor:pointer; }
   .fl { display:flex; align-items:center; gap:6px; padding:5px 0; } .fl span { flex:1; }
-  .fpick { display:flex; gap:10px; width:100%; text-align:left; padding:10px; margin-top:6px; border:1px solid var(--line); border-radius:10px; background:transparent; color:var(--ink); }
-  .fpick.on { border-color:var(--orange); background:var(--orange-soft); }
-  .fstar { font-size:20px; } .ftxt { display:flex; flex-direction:column; gap:2px; } .ftxt small { color:var(--sub); font-size:12px; }
-  .goallink { display:block; margin:2px 0 4px; font-size:13px; }
-  .goalin textarea, .goaledit textarea { width:100%; box-sizing:border-box; font-size:15px; }
-  .goaledit { margin-top:12px; border:1px dashed var(--line); border-radius:10px; padding:8px 10px; }
-  .goaledit summary { font-weight:700; color:var(--blue); cursor:pointer; }
   .goalview { margin-top:8px; padding:8px 10px; border-radius:10px; background:var(--blue-soft); font-size:14px; display:flex; flex-direction:column; gap:4px; }
   .goalview span { display:inline-block; min-width:5.5em; font-weight:700; color:var(--blue); font-size:12px; }
   .goalview.small { margin:0 0 6px; font-size:13px; padding:6px 8px; }
-  .dgroup { display:flex; justify-content:space-between; margin:14px 0 2px; padding:6px 10px; border-radius:8px; background:var(--blue-soft); color:var(--blue); font-weight:700; font-size:14px; }
-  .dgroup.over { background:var(--red-soft); color:var(--red); }
-  .dgroup.today { background:var(--orange-soft); color:var(--orange); }
   .row.isdone { opacity:.5; } .row.isdone .nm { text-decoration:line-through; }
-  .todaybox { margin-top:10px; padding:10px 12px; border-radius:12px; background:var(--red-soft); }
-  .tlabel { font-size:13px; font-weight:700; color:var(--red); }
-  .tbig { display:flex; align-items:baseline; gap:8px; margin:2px 0; }
-  .tbig b { font-size:28px; color:var(--ink); } .tbig span { font-size:14px; color:var(--sub); font-weight:700; }
-  .ahead { margin-top:14px; border:1px dashed var(--line); border-radius:12px; padding:8px 10px; }
-  .ahead summary { font-size:14px; font-weight:700; color:var(--blue); cursor:pointer; }
   .showdone { display:flex; align-items:center; gap:8px; font-size:14px; color:var(--sub); margin:6px 4px; }
 
   /* ---- やる順 ---- */
@@ -423,11 +295,6 @@
   body.composing main { padding-bottom:64vh; }
   body.composing #fab { display:none; }
   .ctop { display:flex; justify-content:space-between; align-items:center; gap:8px; font-size:14px; }
-  .closebtn { flex:none; border:1px solid var(--line); background:var(--soft); color:var(--ink); font-size:15px; font-weight:700;
-              padding:10px 16px; border-radius:999px; min-height:44px; touch-action:manipulation; }
-  .closebig { width:100%; margin-top:16px; min-height:50px; font-size:16px; font-weight:700; touch-action:manipulation; }
-  .cinput { display:flex; gap:8px; margin-top:8px; }
-  .cinput .btn { flex:none; }
   .clabel { font-size:12px; color:var(--sub); margin-top:12px; }
   .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
   .composer .chips { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; padding-bottom:2px; }
@@ -455,20 +322,8 @@
   .cell.today { border-color:var(--blue); }
   .cell.sel { background:var(--blue-soft); border-color:var(--blue); }
   .cell .dn { font-size:13px; font-weight:700; text-align:left; }
-  .cbar { height:5px; background:var(--line); border-radius:3px; overflow:hidden; }
-  .cbar i { display:block; height:100%; background:var(--blue); }
-  .cbar i.full { background:var(--orange); }
   .cell .ch { font-size:10px; color:var(--sub); }
   .cell .ch.rest { color:var(--faint); }
-  .cdl { font-size:10px; font-weight:700; color:var(--blue); background:var(--card); border-radius:4px; }
-  .cdl.late { color:#fff; background:var(--red); }
-  .legend { display:flex; flex-wrap:wrap; gap:12px; font-size:11px; color:var(--sub); margin-top:10px; }
-  .legend .late { color:var(--red); font-weight:700; }
-  .lg { display:inline-block; width:14px; height:5px; background:var(--blue); border-radius:2px; margin-right:4px; vertical-align:middle; }
-  .daysum { margin-top:12px; padding:9px 12px; border-radius:10px; background:var(--soft); font-size:14px; }
-  .daysum.okbg { background:var(--green-soft); } .daysum.full { background:var(--orange-soft); }
-  .verdict { padding:9px 12px; border-radius:10px; font-size:14px; margin:6px 0; }
-  .verdict.good { background:var(--green-soft); color:var(--green); } .verdict.ng { background:var(--red-soft); color:var(--red); }
 
   /* ---- 下から出る画面・お知らせ ---- */
   .modal { position:fixed; inset:0; background:rgba(10,18,28,.45); z-index:10; display:flex; align-items:flex-end; }
@@ -485,6 +340,79 @@
   #busy { position:fixed; top:0; left:0; height:3px; width:100%; background:var(--blue); z-index:30; display:none; animation:pulse 1s infinite; }
   @keyframes pulse { 50% { opacity:.3; } }
   @media (prefers-reduced-motion: reduce) { #busy { animation:none; } #toast { transition:none; } }
+
+  /* ==== シンプル版 ==== */
+  header { padding:8px 14px; }
+  .top { gap:12px; } .today { font-size:18px; color:var(--ink); white-space:nowrap; }
+  .meter { flex:1; margin:0; border:0; background:none; padding:6px 0; text-align:right; font-size:13px; color:var(--sub); min-height:44px; }
+  .meter b { font-size:17px; color:var(--ink); } .meter.over b { color:var(--red); }
+  .meter i { display:block; height:4px; border-radius:2px; background:var(--line); overflow:hidden; margin-top:3px; }
+  .meter u { display:block; height:100%; background:var(--blue); } .meter.over u { background:var(--red); }
+  .top .icon { min-width:44px; min-height:44px; margin-right:-10px; }
+  .tab { font-size:11px; }
+  .row { align-items:center; gap:12px; padding:11px 0; } .row::before { display:none; }
+  .row .nm { font-size:16px; line-height:1.4; overflow-wrap:anywhere; word-break:normal; }
+  .row .meta { gap:3px 10px; margin-top:2px; } .row .meta:empty { display:none; }
+  .row .meta .pill, .row .meta .tag { background:none; border:0; padding:0; font-size:12.5px; line-height:1.4; font-weight:400; }
+  .row .meta .late, .row .meta .soon { font-weight:700; }
+  .chk { appearance:none; -webkit-appearance:none; width:24px; height:24px; padding:0; margin:0; border-radius:50%; border:2px solid var(--pc, var(--faint)); background:var(--card); position:relative; }
+  .row.p5 .chk, .row.p4 .chk { border-width:3px; background:color-mix(in srgb, var(--pc) 14%, var(--card)); }
+  .row.p1 { --pc:var(--faint); }
+  .chk::before { content:""; position:absolute; inset:-12px; }
+  .chk:checked { background:var(--green); border-color:var(--green); }
+  .chk:checked::after { content:""; position:absolute; left:50%; top:45%; width:6px; height:11px; border:solid #fff; border-width:0 2.5px 2.5px 0; transform:translate(-50%,-50%) rotate(45deg); }
+  .pathtxt { font-size:12.5px; padding:2px 0 0; }
+  .rt { flex:none; display:flex; align-items:center; gap:8px; font-size:13px; color:var(--sub); max-width:45%; flex-wrap:wrap; justify-content:flex-end; }
+  .rt em { font-style:normal; font-weight:700; } .rt .late { color:var(--red); } .rt .tm { color:var(--orange); }
+  .mini { min-height:36px; padding:5px 13px; font-size:13px; }
+  .cal { padding:8px 10px 10px; } .calhead { gap:8px; margin:0 0 2px; }
+  .cym { margin-right:auto; border:0; background:none; color:var(--ink); font-size:19px; font-weight:700; padding:6px 4px; min-height:44px; } .cym span { font-size:13px; color:var(--sub); margin-left:6px; }
+  .calhead .icon { min-width:40px; min-height:44px; line-height:1; }
+  .grid { gap:2px; } .grid.wk div { font-size:12px; }
+  .cell { min-height:58px; padding:5px 0 4px; background:none; align-items:center; gap:2px; border-radius:12px; border:0; }
+  .cell .dn { font-size:16px; font-weight:400; width:30px; height:30px; line-height:30px; text-align:center; border-radius:50%; }
+  .cell.today .dn { background:var(--blue-soft); color:var(--blue) !important; font-weight:700; }
+  .cell.sel { background:none; } .cell.sel .dn { background:var(--blue); color:var(--card) !important; font-weight:700; }
+  .cn { font-size:12px; line-height:1.25; min-height:15px; font-weight:700; color:var(--sub); } .cn.late { color:var(--red); }
+  .cspan { width:100%; min-height:3px; } .cspan i { height:3px; margin:0 -1px; }
+  .focuscard { border:1px solid var(--line); padding:4px 14px; }
+  .fhead { flex-wrap:nowrap; } .ffold { flex:1; text-align:left; border:0; background:none; color:var(--ink); font-size:15px; font-weight:700; padding:0; min-height:44px; }
+  .ffold small { font-size:13px; color:var(--orange); margin-left:10px; } .ffold span { font-size:12px; color:var(--sub); margin-left:8px; }
+  .fplus { border:0; background:none; color:var(--blue); font-size:24px; width:44px; height:44px; margin-right:-10px; }
+  .frow { align-items:center; gap:12px; padding:9px 0; --pc:var(--orange); } .frow .nm { font-size:16px; font-weight:400; }
+  .fadd { margin:8px 0; }
+  .daylist { padding:4px 14px; position:relative; } .capbtn { position:absolute; right:10px; top:8px; }
+  .gh { font-size:15px; font-weight:700; padding:12px 0 2px; color:var(--sub); } .gh.over { color:var(--red); } .gh.today { color:var(--ink); font-size:18px; }
+  .none { color:var(--faint); margin:4px 0 12px; }
+  .donebox { margin:0; border-top:1px solid var(--line); } .donebox summary { padding:12px 0; color:var(--green); font-weight:700; cursor:pointer; font-size:14px; }
+  .mprog { display:flex; align-items:center; gap:8px; margin-top:4px; } .mprog i { flex:1; max-width:120px; height:6px; border-radius:3px; background:var(--soft); overflow:hidden; } .mprog u { display:block; height:100%; background:#5B8BD6; }
+  .mprog b { font-size:13px; min-width:36px; text-align:right; } .mprog button { border:1px solid var(--line); background:var(--card); color:var(--blue); width:36px; height:36px; border-radius:50%; font-size:16px; padding:0; }
+  .capset { display:flex; justify-content:center; align-items:center; gap:24px; margin:18px 0; } .capset b { font-size:26px; min-width:130px; text-align:center; } .capset button { width:56px; height:56px; border-radius:50%; border:1px solid var(--line); background:var(--soft); color:var(--ink); font-size:26px; }
+  /* 登録 */
+  #scrim { display:none; position:fixed; inset:0; background:rgba(10,18,28,.45); z-index:7; } body.composing #scrim { display:block; }
+  body.composing main { padding-bottom:calc(var(--nav-h) + 90px); }
+  .composer { max-height:92vh; max-width:720px; margin:0 auto; padding:10px 16px 0; }
+  .ctop { min-height:44px; font-size:16px; } #cTarget { display:flex; gap:6px; min-width:0; flex:1; }
+  .ctab { border:0; background:none; color:var(--sub); font-size:14px; padding:8px 12px; border-radius:999px; white-space:nowrap; min-height:40px; flex:none; } .ctab.on { background:var(--blue-soft); color:var(--blue); font-weight:700; flex:0 1 auto; min-width:0; overflow:hidden; text-overflow:ellipsis; }
+  .xbtn { flex:none; width:44px; height:44px; border:0; border-radius:50%; background:var(--soft); color:var(--ink); font-size:16px; }
+  #cName, #eName { font-size:18px; padding:13px 14px; } #cName { margin-top:6px; }
+  .ckids { font-size:13px; color:var(--green); margin-top:8px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .clabel { display:flex; justify-content:space-between; font-size:13px; margin:14px 0 6px; } .clabel b { color:var(--ink); font-size:14px; } .clabel.need { color:var(--red); font-weight:700; }
+  .segs { display:flex; gap:5px; margin-bottom:5px; } .seg { flex:1 1 auto; min-width:0; min-height:44px; padding:0 2px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--ink); font-size:14px; white-space:nowrap; touch-action:manipulation; }
+  .seg.on { background:var(--blue); border-color:var(--blue); color:var(--card); font-weight:700; }
+  .seg.pri { flex-basis:0; border-bottom:3px solid var(--pfg); } .seg.pri.on { background:var(--pfg); border-color:var(--pfg); color:#fff; } .seg.pri.q1 { --pfg:#6B7684; } .seg.pri.q2.on { --pfg:#667182; } .seg.pri.q4.on { --pfg:#B45309; } .seg.pri.q3.on { --pfg:#155E75; } .seg.pri.q5.on { --pfg:#B91C1C; }
+  .seg.people.on { background:#6D28D9; border-color:#6D28D9; color:#fff; } .seg.gap.on { background:#15803D; border-color:#15803D; color:#fff; }
+  .cdate { margin-top:3px; }
+  .morebtn { display:flex; width:100%; align-items:center; justify-content:space-between; border:0; background:none; color:var(--blue); font-size:14px; font-weight:700; padding:0; margin-top:8px; min-height:44px; } .morebtn small { color:var(--sub); font-weight:400; font-size:13px; }
+  .more, .emore { border-top:1px solid var(--line); } .more textarea, .emore textarea { min-height:64px; }
+  .emore { font-size:15px; margin-top:14px; } .emore summary { color:var(--blue); font-weight:700; font-size:14px; padding:12px 0; cursor:pointer; }
+  .mline { display:flex; align-items:center; gap:10px; font-size:14px; color:var(--ink); margin:10px 0 0; } .mline input:not(.chk) { width:auto; flex:0 1 170px; margin-left:auto; } .chkline { min-height:44px; }
+  .bulk { display:block; padding:14px 0; }
+  .cfoot { position:sticky; bottom:0; background:var(--card); padding:8px 0 calc(12px + env(safe-area-inset-bottom)); } .cfoot .btn { width:100%; min-height:52px; font-size:17px; }
+  .ehead { display:flex; gap:8px; align-items:center; } .panel { max-width:720px; margin:0 auto; } .panel .dateline { margin:0; } .panel .dateline input { flex:1; }
+  .btn { color:var(--card); } .btn.sub { color:var(--ink); } .btn.danger { color:var(--red); }
+  .bopen { padding:4px 0 10px 78px; font-size:14px; } .bopen div { display:flex; justify-content:space-between; gap:8px; padding:3px 0; } .bopen span { color:var(--sub); }
+  .goalview span { background:none; }
 </style>
 </head>
 <body>
@@ -930,28 +858,24 @@
 <script>try { var th = localStorage.getItem('task-theme'); if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th); } catch (e) {}</script>
 <div id="busy"></div>
 <header>
-  <div class="top"><span class="today" id="todayLabel"></span>
-    <div class="qswitch">
-      <button class="qs" data-tab="log" onpointerdown="tapTab(event,'log')" onclick="tapTab(event,'log')">記録</button>
-      <button class="qs" data-tab="cal" onpointerdown="tapTab(event,'cal')" onclick="tapTab(event,'cal')">カレンダー</button>
-    </div>
+  <div class="top"><b class="today" id="todayLabel"></b><button class="meter" id="meter" onclick="openCap(S.today)" aria-label="今日使える時間を変える"></button>
     <button class="icon" onclick="openSettings()" aria-label="設定">⚙︎</button></div>
-  <div class="meter" id="meter"></div>
 </header>
 <main id="view"><div class="card muted">読み込み中…</div></main>
 <button id="fab" onclick="openComposer(null)" aria-label="タスクを追加">＋</button>
 <nav class="tabs">
-  <button class="tab" data-tab="load" onpointerdown="tapTab(event,'load')" onclick="tapTab(event,'load')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/></svg>負荷</button>
   <button class="tab" data-tab="cal" onpointerdown="tapTab(event,'cal')" onclick="tapTab(event,'cal')"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>カレンダー</button>
+  <button class="tab" data-tab="log" onpointerdown="tapTab(event,'log')" onclick="tapTab(event,'log')"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></svg>記録</button>
   <button class="tab" data-tab="tree" onpointerdown="tapTab(event,'tree')" onclick="tapTab(event,'tree')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h6M9 12h10M9 19h10M7 5v14"/></svg>ツリー</button>
   <button class="tab" data-tab="plan" onpointerdown="tapTab(event,'plan')" onclick="tapTab(event,'plan')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M4 6h1M4 12h1M4 18h1"/></svg>やる順</button>
-  <button class="tab" data-tab="log" onpointerdown="tapTab(event,'log')" onclick="tapTab(event,'log')"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></svg>記録</button>
   <button class="tab" data-tab="ask" onpointerdown="tapTab(event,'ask')" onclick="tapTab(event,'ask')"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-8l-4 3v-3H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M10 9.2a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6.9v.4M12 14h.01"/></svg>聞くこと</button>
 </nav>
+<div id="scrim" onclick="closeComposer()"></div>
 <div id="composer" class="composer hidden">
-  <div class="ctop"><div id="cTarget"></div><button class="closebtn" onpointerdown="event.preventDefault();closeComposer()" onclick="closeComposer()" aria-label="閉じる">✕ 閉じる</button></div>
-  <div class="cinput"><input id="cName" type="text" enterkeyhint="send" autocomplete="off" onkeydown="onNameKey(event)"><button class="btn" id="cAdd" onclick="quickAdd()">追加</button></div>
+  <div class="ctop"><div id="cTarget"></div><button class="xbtn" onclick="closeComposer()" aria-label="閉じる">✕</button></div>
+  <input id="cName" type="text" enterkeyhint="send" autocomplete="off" aria-label="タスク名" onkeydown="onNameKey(event)">
   <div id="cChips"></div>
+  <div class="cfoot"><button class="btn" id="cAdd" onclick="quickAdd()">追加</button></div>
 </div>
 <div id="modal" class="modal hidden" onclick="if(event.target===this)closeModal()"><div class="panel" id="panel"></div></div>
 <div id="toast"></div>
@@ -981,8 +905,6 @@ function fmtH(h) {
   var s = (hh ? hh + '時間' : '') + (mm ? mm + '分' : '');
   return (neg ? '−' : '') + (s || '0分');
 }
-/** 小さい場所用：「1:30」の形 */
-function fmtHM(h) { var t = Math.round(h * 60); return Math.floor(t / 60) + ':' + pad(t % 60); }
 
 /** 「10/25」「明日」「金」「来週月」などを yyyy-mm-dd にする */
 function parseDate(s, today) {
@@ -1142,34 +1064,6 @@ function finishMap(P) {
 }
 
 /** 締め切り日ごとの必要時間と、使える時間の比較 */
-function loadTable(M, today, todayLeft, settings) {
-  var open = M.openLeaves(), byDate = {}, noDl = 0, overdue = 0, overdueN = 0, noEst = 0;
-  open.forEach(function (t) {
-    if (!t.estimate) noEst++;
-    var dl = M.effDeadline(t).date;
-    if (!dl) { noDl += t.estimate; return; }
-    if (dl < today) { overdue += t.estimate; overdueN++; dl = today; }
-    byDate[dl] = (byDate[dl] || 0) + t.estimate;
-  });
-  function capUntil(d) {
-    var c = todayLeft;
-    for (var x = addDays(today, 1); x <= d; x = addDays(x, 1)) c += capOf(x, settings);
-    return round2(c);
-  }
-  function needUntil(d) {
-    var n = 0;
-    Object.keys(byDate).forEach(function (k) { if (k <= d) n += byDate[k]; });
-    return round2(n);
-  }
-  var rows = Object.keys(byDate).sort().map(function (d) {
-    var need = needUntil(d), cap = capUntil(d);
-    return { date: d, day: round2(byDate[d]), need: need, cap: cap, slack: round2(cap - need) };
-  });
-  return {
-    rows: rows, needUntil: needUntil, capUntil: capUntil,
-    noDeadline: round2(noDl), overdue: round2(overdue), overdueN: overdueN, noEstimate: noEst
-  };
-}
 
 /** 締め切りが近い順・優先度が高い順に、1日に使える時間へ自動で割り振る */
 function makePlan(M, today, todayLeft, settings) {
@@ -1297,7 +1191,7 @@ function actualByTask(logs) {
 var S = { tasks: [], settings: { weekday: 6, weekend: 0 },
   today: (function () { var d = new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); })() };
 var M = buildModel([]);
-var tab = 'load', todayLeft = null, collapsed = {}, showDone = false;
+var tab = 'cal', todayLeft = null, collapsed = {}, showDone = false;
 var addCtx = null;
 // ボタン入力用
 var C = { open: false, parentId: null, estimate: null, deadline: '', dlKey: '', dlTime: '', startDate: '', priority: null, saving: false,
@@ -1385,9 +1279,9 @@ function render() {
     b.classList.toggle('on', b.getAttribute('data-tab') === (tab === 'outlook' ? 'cal' : tab));
   });
   ACT = actualByTask(S.logs);
-  $('view').innerHTML = tab === 'load' ? viewLoad() : tab === 'cal' ? viewCal() : tab === 'tree' ? viewTree() : tab === 'log' ? viewLog() : tab === 'ask' ? viewAsk() : tab === 'outlook' ? viewOutlook() : viewPlan();
+  $('view').innerHTML = tab === 'cal' ? viewCal() : tab === 'tree' ? viewTree() : tab === 'log' ? viewLog() : tab === 'ask' ? viewAsk() : tab === 'outlook' ? viewOutlook() : viewPlan();
   document.body.classList.toggle('on-ask', tab === 'ask');
-  document.body.classList.toggle('on-log', tab === 'log');
+  document.body.classList.toggle('on-log', tab === 'log' || tab === 'outlook');
   renderMeter();
   saveTodaySnap();
   if (C.open) renderComposer();
@@ -1396,15 +1290,23 @@ function render() {
 // ---- ボタンで追加 ----
 function openComposer(parentId) {
   closeModal();
-  C.open = true;
+  C.open = true; C.more = false; C.needDl = false; C.showGoal = false; C.purpose = ''; C.goal = '';
   setTarget(parentId);
+  // カレンダーで先の日を選んでいるときは、その日を締め切りにしておく
+  if (parentId === null && tab === 'cal' && selDay > S.today) { C.dlKey = 'custom'; C.deadline = selDay; }
   document.body.classList.add('composing');
   $('composer').classList.remove('hidden');
-  if (tab !== 'tree') tab = 'tree';
   render();
   scrollToTarget();
-  setTimeout(function () { $('cName').focus(); }, 60);
+  $('cName').focus();
 }
+/** キーボードが出ても、入力欄とボタンが隠れないように持ち上げる */
+function fitComposer() {
+  var v = window.visualViewport; if (!v) return;
+  $('composer').style.bottom = Math.max(0, window.innerHeight - v.height - v.offsetTop) + 'px';
+  $('composer').style.maxHeight = Math.round(v.height * 0.92) + 'px';
+}
+if (window.visualViewport) { visualViewport.addEventListener('resize', fitComposer); visualViewport.addEventListener('scroll', fitComposer); }
 function closeComposer() {
   if (!C.open) return;
   var a = document.activeElement; if (a && a.blur) a.blur();
@@ -1415,7 +1317,7 @@ function closeComposer() {
 }
 function setTarget(parentId) {
   C.parentId = parentId;
-  C.estimate = null; C.deadline = ''; C.dlKey = ''; C.dlTime = ''; C.priority = null; C.repeat = ''; C.every = false; C.who = null; C.mode = null; C.startDate = '';
+  C.estimate = null; C.deadline = ''; C.dlKey = ''; C.dlTime = ''; C.priority = null; C.repeat = ''; C.every = false; C.who = null; C.mode = null; C.startDate = ''; C.needDl = false;
   if (parentId !== null) collapsed[parentId] = false;
 }
 function retarget(parentId) { setTarget(parentId); render(); scrollToTarget(); $('cName').focus(); }
@@ -1427,136 +1329,78 @@ function scrollToTarget() {
 function targetParent() { return C.parentId === null ? null : M.byId[C.parentId]; }
 function effPriority() { var p = targetParent(); return C.priority || (p ? p.priority : 3); }
 
+var PRI_LABEL_ = { 5: '最優先', 4: '高', 3: '中', 2: '低', 1: '後で' };
+function shortDate(d) { return md(d) + '(' + W[dow(d)] + ')'; }
+/** 選択ボタンの1列。list = [値, 表示, 追加クラス] */
+function segs(list, cur, fnName) {
+  return '<div class="segs">' + list.map(function (x) {
+    return '<button class="seg ' + (x[2] || '') + (x[0] === cur ? ' on' : '') + '" onclick="' + fnName + '(\'' + x[0] + '\')">' + x[1] + '</button>';
+  }).join('') + '</div>';
+}
+var WHO_OPTS = [['self', '🙋 自分で'], ['others', '👥 人に聞く', 'people'], ['gap', '⏱ 隙間時間', 'gap']];
+var PRI_OPTS = [5, 4, 3, 2, 1].map(function (n) { return [n, PRI_LABEL_[n], 'pri q' + n]; });
+function needsDl() { var p = targetParent(); return !(C.deadline || (p ? M.effDeadline(p).date : C.repeat)); }
 function renderComposer() {
   var p = targetParent();
-  var head;
-  if (!p) {
-    head = '<b>親タスクを追加</b>';
-  } else {
-    head = '<b>「' + esc(p.name) + '」</b>の下に<b>' + LV[LV.indexOf(p.level) + 1] + '</b>を追加'
-      + ' <button class="link" onclick="retarget(null)">親を追加に切替</button>';
-  }
-  $('cTarget').innerHTML = head;
-  $('cName').placeholder = p ? '名前を入れてEnter（続けて追加OK）' : '親タスク名';
+  $('cTarget').innerHTML = p
+    ? '<button class="ctab" onclick="retarget(null)">新しいタスク</button><button class="ctab on">' + esc(p.name) + ' の中</button>'
+    : '<b>新しいタスク</b>';
+  $('cName').placeholder = p ? LV[LV.indexOf(p.level) + 1] + 'タスク名' : 'タスク名';
   $('cName').disabled = C.saving;
   $('cAdd').disabled = C.saving;
-  $('cAdd').textContent = C.saving ? '保存中…' : '追加';
 
-  var curMin = C.estimate ? Math.round(C.estimate * 60) : 0;
   var h = '';
-  // 締め切りは一番上
-  var dh = (function () { var h = '';
-  if (!p && C.repeat) {
-    h += '<p class="muted" style="margin:8px 0 0">締め切りは各回の日付になります。7日先までの分が自動で追加されます。</p>';
-  } else {
-  var inheritLabel = p ? (M.effDeadline(p).date ? '上と同じ（' + dayLabel(M.effDeadline(p).date) + '）' : '上と同じ（なし）') : 'なし';
-  var picks = [['', inheritLabel], ['today', '今日'], ['tomorrow', '明日'], ['after2', '明後日'], ['fri', '金曜'], ['nextmon', '来週月']];
-  var custom = C.dlKey === 'custom';
-  h += '<div class="clabel" style="margin-top:2px">締め切り</div><div class="chips">';
-  picks.forEach(function (x) {
-    h += '<button class="chip' + (C.dlKey === x[0] ? ' on' : '') + '" onclick="setDl(\'' + x[0] + '\')">' + x[1] + '</button>';
-  });
-  h += '</div><div class="dateline"><span class="muted">日付を指定：</span>'
-    + '<input type="date" class="dateinput' + (custom ? ' on' : '') + '" value="' + (custom ? C.deadline : '') + '" onchange="setDl(\'custom\', this.value)">'
-    + (custom ? '<button class="link" onclick="setDl(\'\')">解除</button>' : '') + '</div>';
+  var kids = p ? (M.kids[p.id] || []) : [];
+  if (kids.length) h += '<div class="ckids">✓ ' + kids.map(function (k) { return esc(k.name); }).join('、') + '</div>';
+
+  // 1. 締め切り
+  if (!p && C.repeat) h += '<div class="clabel">締め切り<b>' + recurWhen({ type: C.repeat, dows: C.dows, mday: C.mday }) + '</b></div>';
+  else {
+    var pd = p ? M.effDeadline(p).date : '', shown = C.deadline || pd;
+    var picks = (pd ? [['', '親と同じ']] : []).concat([['today', '今日'], ['tomorrow', '明日']], pd ? [] : [['after2', '明後日']], [['fri', '金曜'], ['nextmon', '来週月'], ['custom', '日付']]);
+    h += '<div class="clabel' + (C.needDl && needsDl() ? ' need' : '') + '">' + (C.needDl && needsDl() ? '締め切りを選んでください' : '締め切り')
+      + (shown ? '<b>' + shortDate(shown) + (C.dlTime ? ' ' + C.dlTime : '') + '</b>' : '') + '</div>'
+      + segs(picks, C.dlKey || (pd ? '' : null), 'setDl');
+    if (C.dlKey === 'custom') h += '<input type="date" id="cDate" class="cdate" aria-label="締め切りの日付" value="' + C.deadline + '" onchange="setDl(\'custom\', this.value)">';
   }
-  if (C.dlKey || (!p && C.repeat)) h += timeRow();
-  return h; })();
-  h += dh;
-  if (p) {
-    var root = p; while (root.parentId !== null && M.byId[root.parentId]) root = M.byId[root.parentId];
-    if (root.purpose || root.goal) h += goalView(root, true);
-  } else if (!C.repeat) {
-    if (!C.showGoal) h += '<button class="link goallink" onclick="C.showGoal=true;renderComposer();setTimeout(function(){$(\'cPurpose\').focus()},30)">🎯 目的・ゴールも書く（任意）</button>';
-    else h += '<div class="goalin"><div class="clabel" style="margin-top:4px">🎯 目的（なぜやる？）</div>'
-      + '<textarea id="cPurpose" rows="2" placeholder="例：A社にRPA導入の価値を理解してもらうため" oninput="C.purpose=this.value">' + esc(C.purpose || '') + '</textarea>'
-      + '<div class="clabel">🏁 目標・ゴールイメージ（どうなったら完了？）</div>'
-      + '<textarea id="cGoal" rows="2" placeholder="例：部長がOKを出し、次回の打ち合わせ日が決まっている" oninput="C.goal=this.value">' + esc(C.goal || '') + '</textarea>'
-      + '<button class="link" onclick="C.showGoal=false;C.purpose=\'\';C.goal=\'\';renderComposer()">書かない（閉じる）</button></div>';
+  // 2. 優先度　3. 進め方
+  h += '<div class="clabel">優先度</div>' + segs(PRI_OPTS, effPriority(), 'setPri');
+  h += '<div class="clabel">進め方</div>' + segs(WHO_OPTS, effWho(), 'setWho');
+
+  // たまに使うもの
+  var sum = [C.estimate ? fmtH(C.estimate) : '', C.startDate ? shortDate(C.startDate) + '〜' : '', C.repeat ? RECUR_NAMES[C.repeat] : '', C.mode === 'bucket' ? 'まとめて' : '', C.purpose || C.goal ? '目的' : ''].filter(Boolean).join('・');
+  h += '<button class="morebtn" aria-expanded="' + !!C.more + '" onclick="C.more=!C.more;renderComposer()"><span>' + (C.more ? '▴' : '▾') + ' くわしく</span><small>' + sum + '</small></button>';
+  if (C.more) h += composerMore(p);
+  $('cChips').innerHTML = h;
+}
+function composerMore(p) {
+  var cur = C.estimate ? Math.round(C.estimate * 60) : '', h = '<div class="more">';
+  h += '<div class="clabel">かかる時間</div>' + segs([[15, '15分'], [30, '30分'], [60, '1時間'], [120, '2時間'], [180, '3時間']], cur, 'setEstMin')
+    + '<label class="mline">ほか<input type="number" min="0" step="5" inputmode="numeric" value="' + cur + '" onchange="C.estimate=(+this.value||0)/60||null;renderComposer()">分</label>';
+  if (!needsDl()) h += '<label class="mline">時刻<input type="time" value="' + C.dlTime + '" onchange="setDlTime(this.value)">まで</label>';
+  if (!C.repeat) h += '<label class="mline">開始日<input type="date" value="' + C.startDate + '" onchange="setStart(this.value)"></label>'
+    + (C.startDate && C.deadline && C.startDate > C.deadline ? '<div class="err">開始日が締め切りより後です</div>' : '');
+  if (!p) {
+    h += '<div class="clabel">繰り返し</div>' + segs([['', 'なし'], ['daily', '毎日'], ['weekdays', '平日'], ['weekly', '毎週'], ['monthly', '毎月']], C.repeat, 'setRepeat');
+    if (C.repeat === 'weekly') h += '<div class="segs">' + [1, 2, 3, 4, 5, 6, 0].map(function (d) {
+      return '<button class="seg' + (C.dows.indexOf(d) >= 0 ? ' on' : '') + '" onclick="toggleDow(' + d + ')">' + W[d] + '</button>'; }).join('') + '</div>';
+    if (C.repeat === 'monthly') h += '<label class="mline">毎月<input type="number" min="1" max="31" inputmode="numeric" value="' + C.mday + '" onchange="C.mday=Math.min(31,Math.max(1,+this.value||1));renderComposer()">日</label>';
   }
   var rc = recurCtx(p);
-  if (rc) {
-    h += '<button class="everybtn' + (C.every ? ' on' : '') + '" onclick="C.every=!C.every;renderComposer();keepFocus()">'
-      + '<span class="box">' + (C.every ? '✓' : '') + '</span><span><b>🔁 毎回この' + LV[LV.indexOf(p.level) + 1] + 'タスクもつける</b>'
-      + '<small>' + esc(rc.rule.name) + '（' + recurWhen(rc.rule) + '）の今後の回すべてに追加します</small></span></button>';
-  }
-  h += '<div class="clabel">見積もり（分）</div><div class="chips">';
-  [10, 15, 30, 45, 60, 90, 120, 180, 240].forEach(function (m) {
-    h += '<button class="chip' + (curMin === m ? ' on' : '') + '" onclick="setEstMin(' + m + ')">' + m + '分</button>';
-  });
-  h += '</div><div class="stepper">'
-    + '<button class="chip step" onclick="stepEstMin(-15)">−15分</button>'
-    + '<button class="chip step" onclick="stepEstMin(-5)">−5分</button>'
-    + '<div class="stepval">' + (curMin ? curMin + '分' : '未設定') + '</div>'
-    + '<button class="chip step" onclick="stepEstMin(5)">＋5分</button>'
-    + '<button class="chip step" onclick="stepEstMin(15)">＋15分</button>'
-    + '</div>';
-
-  if (!p) {
-    h += '<div class="clabel">繰り返し</div><div class="chips">';
-    [['', 'なし'], ['daily', '毎日'], ['weekdays', '平日'], ['weekly', '毎週'], ['monthly', '毎月']].forEach(function (x) {
-      h += '<button class="chip' + (C.repeat === x[0] ? ' on' : '') + '" onclick="setRepeat(\'' + x[0] + '\')">' + x[1] + '</button>';
-    });
-    h += '</div>';
-    if (C.repeat === 'weekly') {
-      h += '<div class="chips">';
-      [1, 2, 3, 4, 5, 6, 0].forEach(function (d) {
-        h += '<button class="chip pri' + (C.dows.indexOf(d) >= 0 ? ' on' : '') + '" onclick="toggleDow(' + d + ')">' + W[d] + '</button>';
-      });
-      h += '</div>';
-    }
-    if (C.repeat === 'monthly') {
-      h += '<div class="stepper"><button class="chip step" onclick="stepMday(-1)">−1日</button>'
-        + '<div class="stepval">毎月 ' + C.mday + '日' + (C.mday > 28 ? '<div class="muted">（ない月は月末）</div>' : '') + '</div>'
-        + '<button class="chip step" onclick="stepMday(1)">＋1日</button></div>';
-    }
-  }
-  if (!C.repeat) {
-    h += '<div class="clabel">開始日（何日かかけてやるとき）</div><div class="chips">'
-      + '<button class="chip' + (!C.startDate ? ' on' : '') + '" onclick="setStart(\'\')">なし</button>'
-      + '<button class="chip' + (C.startDate === S.today ? ' on' : '') + '" onclick="setStart(S.today)">今日から</button>'
-      + '<button class="chip' + (C.startDate === addDays(S.today, 1) ? ' on' : '') + '" onclick="setStart(addDays(S.today,1))">明日から</button></div>'
-      + '<div class="dateline"><span class="muted">日付を指定：</span><input type="date" class="dateinput' + (C.startDate && C.startDate !== S.today && C.startDate !== addDays(S.today, 1) ? ' on' : '') + '" value="' + C.startDate + '" onchange="setStart(this.value)"></div>';
-    if (C.startDate && C.deadline && C.startDate > C.deadline) h += '<div class="err">開始日が締め切りより後になっています</div>';
-  }
-
-  h += '<div class="clabel">優先度</div><div class="chips">';
-  [5, 4, 3, 2, 1].forEach(function (n) {
-    h += '<button class="chip prichip q' + n + (effPriority() === n ? ' on' : '') + '" onclick="setPri(' + n + ')"><i></i>' + PRI_LABEL[n] + '</button>';
-  });
-  var ew = effWho();
-  h += '</div><div class="clabel">進め方</div><div class="chips">'
-    + '<button class="chip whochip' + (ew === 'self' ? ' on' : '') + '" onclick="setWho(\'self\')">🙋 自分で完結</button>'
-    + '<button class="chip whochip people' + (ew === 'others' ? ' on' : '') + '" onclick="setWho(\'others\')">👥 人に聞く・依頼</button>'
-    + '<button class="chip whochip gap' + (ew === 'gap' ? ' on' : '') + '" onclick="setWho(\'gap\')">⏱ 隙間時間でできる</button>'
-    + '</div>';
-  var em = effMode();
-  h += '<div class="clabel">予定への入れ方</div><div class="chips">'
-    + '<button class="chip modechip' + (em === 'single' ? ' on' : '') + '" onclick="setMode(\'single\')">📌 個別に予定を入れる</button>'
-    + '<button class="chip modechip bucket' + (em === 'bucket' ? ' on' : '') + '" onclick="setMode(\'bucket\')">🗂 バケットでまとめてやる</button>'
-    + '</div><div class="clabel"><button class="link" onclick="openBulk(C.parentId)">文章でまとめて入力する</button></div>';
-  h += '<button class="btn sub closebig" onpointerdown="event.preventDefault();closeComposer()" onclick="closeComposer()">入力を終わって閉じる</button>';
-  $('cChips').innerHTML = h;
+  if (rc) h += '<label class="mline chkline"><input type="checkbox" class="chk"' + (C.every ? ' checked' : '') + ' onchange="C.every=this.checked">毎回つける（' + recurWhen(rc.rule) + '）</label>';
+  h += '<div class="clabel">Outlookの予定</div>' + segs([['single', '個別に入れる'], ['bucket', 'まとめて1枠']], effMode(), 'setMode');
+  if (!p && !C.repeat) h += '<div class="clabel">目的</div><textarea id="cPurpose" rows="2" oninput="C.showGoal=true;C.purpose=this.value">' + esc(C.purpose || '') + '</textarea>'
+    + '<div class="clabel">ゴール</div><textarea id="cGoal" rows="2" oninput="C.showGoal=true;C.goal=this.value">' + esc(C.goal || '') + '</textarea>';
+  return h + '<button class="link bulk" onclick="openBulk(C.parentId)">文章でまとめて入力</button></div>';
 }
 /** 親タスクの目的・ゴールの表示 */
 function goalView(t, small) {
   return '<div class="goalview' + (small ? ' small' : '') + '">'
-    + (t.purpose ? '<div><span>🎯 目的</span>' + esc(t.purpose) + '</div>' : '')
-    + (t.goal ? '<div><span>🏁 ゴール</span>' + esc(t.goal) + '</div>' : '') + '</div>';
+    + (t.purpose ? '<div><span>目的</span>' + esc(t.purpose) + '</div>' : '')
+    + (t.goal ? '<div><span>ゴール</span>' + esc(t.goal) + '</div>' : '') + '</div>';
 }
 function keepFocus() { if (!('ontouchstart' in window)) $('cName').focus(); }
-function setEstMin(m) { var cur = C.estimate ? Math.round(C.estimate * 60) : 0; C.estimate = cur === m ? null : m / 60; renderComposer(); keepFocus(); }
-function stepEstMin(d) {
-  var m = (C.estimate ? Math.round(C.estimate * 60) : 0) + d;
-  C.estimate = m > 0 ? m / 60 : null;
-  renderComposer(); keepFocus();
-}
-function setEst(v) { C.estimate = C.estimate === v ? null : v; renderComposer(); keepFocus(); }
-function stepEst(d) {
-  var v = round2((C.estimate || 0) + d);
-  C.estimate = v > 0 ? v : null;
-  renderComposer(); keepFocus();
-}
+function setEstMin(m) { var cur = C.estimate ? Math.round(C.estimate * 60) : 0; C.estimate = cur === +m ? null : m / 60; renderComposer(); keepFocus(); }
 function estLabel(h) {
   var hh = Math.floor(h + 1e-9), mm = Math.round((h - hh) * 60);
   return (hh ? hh + '時間' : '') + (mm ? mm + '分' : '') || '0分';
@@ -1570,24 +1414,14 @@ function dlFromKey(key) {
   return '';
 }
 function setDl(key, date) {
-  if (key === 'custom' && !date) key = '';
   C.dlKey = key;
-  C.deadline = key === 'custom' ? date : dlFromKey(key);
-  renderComposer(); keepFocus();
+  C.deadline = key === 'custom' ? (date !== undefined ? date : C.deadline) : dlFromKey(key);
+  if (!C.deadline) C.dlTime = '';
+  renderComposer();
+  if (key === 'custom' && date === undefined) { var i = $('cDate'); try { i.focus(); i.showPicker(); } catch (e) {} }
+  else keepFocus();
 }
-function setPri(n) { C.priority = n; renderComposer(); keepFocus(); }
-/** 締め切り時刻のボタン */
-function timeRow() {
-  var picks = ['', '09:00', '10:00', '12:00', '15:00', '17:00', '18:00'];
-  var custom = C.dlTime && picks.indexOf(C.dlTime) < 0;
-  var h = '<div class="clabel">締め切りの時刻</div><div class="chips">';
-  picks.forEach(function (t) {
-    h += '<button class="chip' + (C.dlTime === t ? ' on' : '') + '" onclick="setDlTime(\'' + t + '\')">' + (t ? t.replace(/^0/, '') : 'なし') + '</button>';
-  });
-  h += '</div><div class="dateline"><span class="muted">時刻を指定：</span>'
-    + '<input type="time" class="dateinput' + (custom ? ' on' : '') + '" value="' + (custom ? C.dlTime : '') + '" onchange="setDlTime(this.value)"></div>';
-  return h;
-}
+function setPri(n) { C.priority = +n; renderComposer(); keepFocus(); }
 function setDlTime(t) { C.dlTime = t || ''; renderComposer(); keepFocus(); }
 function effWho() { var p = targetParent(); return C.who || (p && (p.who === 'others' || p.who === 'gap') ? p.who : 'self'); }
 function setStart(v) { C.startDate = v || ''; renderComposer(); keepFocus(); }
@@ -1611,7 +1445,6 @@ function toggleDow(d) {
   if (i >= 0) C.dows.splice(i, 1); else C.dows.push(d);
   renderComposer(); keepFocus();
 }
-function stepMday(d) { C.mday = Math.min(31, Math.max(1, C.mday + d)); renderComposer(); keepFocus(); }
 
 function onNameKey(e) {
   if (e.key === 'Enter' && !e.isComposing && e.keyCode !== 229) { e.preventDefault(); quickAdd(); }
@@ -1621,6 +1454,7 @@ function quickAdd() {
   if (C.saving) return;
   var inp = $('cName'), name = inp.value.trim();
   if (!name) { inp.focus(); return; }
+  if (needsDl()) { C.needDl = true; renderComposer(); $('cName').blur(); return; }
   var p = targetParent();
   var node = { name: name, estimate: C.estimate || 0, priority: effPriority(), deadline: C.deadline,
                deadlineTime: C.deadline ? C.dlTime : '', startDate: C.startDate, who: effWho(), mode: effMode(), children: [] };
@@ -1653,7 +1487,8 @@ function quickAdd() {
     renderComposer();
     callRaw('addRecurring', [rule], function () {
       C.saving = false;
-      toast('繰り返しタスクを登録しました');
+      setTarget(null); C.more = false;
+      toast('登録しました');
       setTimeout(function () { $('cName').focus(); }, 60);
     }, function () { C.saving = false; inp.value = name; });
     return;
@@ -1668,7 +1503,7 @@ function quickAdd() {
       C.showGoal = false; C.purpose = ''; C.goal = '';
       if (res && res.newIds && res.newIds.length) {
         setTarget(res.newIds[0]);
-        toast('親を登録しました。続けて子タスクを追加できます');
+        toast('登録しました');
       }
       setTimeout(function () { scrollToTarget(); $('cName').focus(); }, 60);
     }, function () { C.saving = false; inp.value = name; });
@@ -1697,11 +1532,6 @@ function isPast(date, time) {
   if (date < S.today) return true;
   return date === S.today && !!time && time <= nowHM();
 }
-/** 今日の締め切りまで、あと何時間か */
-function leftToday(time) {
-  var p = time.split(':'), d = new Date(), end = new Date(d.getFullYear(), d.getMonth(), d.getDate(), +p[0], +p[1]);
-  return (end - d) / 3600000;
-}
 /** 締め切りの表示：今日・明日でも日付まで出す（例：今日 10/18(日) 17:00） */
 function dlText(date, time) {
   var dt = toDate(date), md = (dt.getUTCMonth() + 1) + '/' + dt.getUTCDate() + '(' + W[dt.getUTCDay()] + ')';
@@ -1715,12 +1545,11 @@ function dlPill(t, done) {
   var cls = done ? '' : past ? ' late' : dl.date <= addDays(S.today, 1) ? ' soon' : '';
   var extra = '';
   if (past) extra = ' 期限切れ';
-  else if (!done && dl.date === S.today && dl.time) extra = '（あと' + fmtH(leftToday(dl.time)) + '）';
   return '<span class="pill' + cls + (dl.own ? '' : ' inherit') + '">〆' + dlText(dl.date, dl.time) + extra + '</span>';
 }
-var PRI_LABEL = { 5: '最優先', 4: '高', 3: '中', 2: '低', 1: '後で' };
+var PRI_LABEL = PRI_LABEL_;
 function priBadge(p) { return '<span class="prio q' + p + '"><i></i>' + PRI_LABEL[p] + '</span>'; }
-function whoBadge(t) { return t.who === 'others' ? '<span class="pill people">👥 人が必要</span>' : t.who === 'gap' ? '<span class="pill gap">⏱ 隙間でOK</span>' : ''; }
+function whoBadge(t) { return t.who === 'others' ? '<span class="pill" title="人に聞く">👥</span>' : t.who === 'gap' ? '<span class="pill" title="隙間時間">⏱</span>' : ''; }
 function spanPill(t) {
   var st = M.effStart(t), e = M.effDeadline(t);
   if (!st) return '';
@@ -1730,203 +1559,25 @@ function spanPill(t) {
 }
 function pill(text, cls) { return '<span class="pill' + (cls ? ' ' + cls : '') + '">' + text + '</span>'; }
 
-/** 画面上部：今日の時間メーター（30分＝1マス） */
+/** 画面上部：今日中にやる時間 / 今日使える時間 */
 function renderMeter() {
-  var dt = toDate(S.today);
-  $('todayLabel').innerHTML = '<b>' + (dt.getUTCMonth() + 1) + '月' + dt.getUTCDate() + '日(' + W[dt.getUTCDay()] + ')</b>今日';
-  var P = planNow();
-  var fin = finishMap(P);
-  var lateN = M.openLeaves().filter(function (t) {
-    var dl = M.effDeadline(t).date;
-    var e = M.effDeadline(t);
-    return dl && (isPast(e.date, e.time) || (fin[t.id] && fin[t.id] > dl));
-  }).length;
-  var today = P.days.filter(function (d) { return d.date === S.today; })[0];
-  var unsched = today ? today.items.filter(function (x) { return !x.t.sched && x.t.mode !== 'bucket'; }).map(function (x) { return x.t.id; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).length : 0;
-  var bucketH = today ? today.items.filter(function (x) { return x.t.mode === 'bucket'; }).reduce(function (s, x) { return s + x.h; }, 0) : 0;
-  var bucketTodo = bucketH > 0 && !(S.bucketSched || {})[S.today];
-  var waitN = today ? today.items.filter(function (x) { return x.t.sched === 'exported'; }).map(function (x) { return x.t.id; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).length : 0;
-  if ((S.bucketSched || {})[S.today] === 'exported') waitN++;
-  var used = today ? today.used : 0, cap = todayLeft || 0;
-  var h = '<div class="meter-line"><span><span class="big">' + bigTime(used) + '</span> ／ ' + fmtH(cap) + ' 使える</span>'
-    + (lateN ? '<button class="alert" onclick="setTab(\'cal\')">間に合わない ' + lateN + '件</button>' : '<span>' + (cap ? (used >= cap ? 'いっぱい' : 'あと' + fmtH(round2(cap - used)) + '空き') : '') + '</span>')
-    + '</div>';
-  if (cap > 0) {
-    var n = Math.min(32, Math.ceil(cap / 0.5)), filled = Math.round(used / 0.5);
-    h += '<div class="blocks" role="img" aria-label="今日の予定 ' + fmtH(used) + ' / 使える ' + fmtH(cap) + '">';
-    for (var i = 0; i < n; i++) h += '<i class="' + (i < filled ? (filled >= n ? 'on full' : 'on') : '') + '"></i>';
-    h += '</div>';
-  } else {
-    h += '<div class="blocks rest">今日は作業時間を入れていません（カレンダーで変更できます）</div>';
-  }
-  if (unsched || bucketTodo || waitN) h += '<button class="unsched" onclick="setTab(\'outlook\')">'
-    + [unsched || bucketTodo ? '📅 まだOutlookに入れていない：' + [unsched ? '個別 ' + unsched + '件' : '', bucketTodo ? 'バケット枠 ' + fmtH(bucketH) : ''].filter(Boolean).join('・') : '',
-       waitN ? '📤 確認待ち ' + waitN + '件' : ''].filter(Boolean).join('　') + '</button>';
-  $('meter').innerHTML = h;
+  $('todayLabel').textContent = shortDate(S.today);
+  var due = M.openLeaves().filter(function (t) { var e = M.effDeadline(t); return !t.temp && e.date && e.date <= S.today; });
+  var need = round2(due.reduce(function (s, t) { return s + restH(t); }, 0)), cap = todayLeft || 0;
+  $('meter').className = 'meter' + (need > cap + 1e-9 ? ' over' : '');
+  $('meter').innerHTML = '<span><b>' + fmtH(need) + '</b> / ' + fmtH(cap) + '</span><i><u style="width:' + (cap ? Math.min(100, need / cap * 100) : need ? 100 : 0) + '%"></u></i>';
 }
+function restH(t) { return t.estimate * (1 - (t.progress || 0) / 100); }
 
-// ---- タスク量のグラフ（優先度 × 進め方） ----
-var WHO_DEF = [['others', '👥 人に聞く・依頼', '人に聞く'], ['self', '🙋 自分で完結', '自分で完結'], ['gap', '⏱ 隙間時間', '隙間時間']];
-var chartScope = 'today';
-function whoKey(t) { return t.who === 'others' || t.who === 'gap' ? t.who : 'self'; }
-/** items = [{ t: タスク, h: 時間 }] を、優先度ごと・進め方ごとに集計してグラフにする */
-function taskChart(items) {
-  var rows = {}, tot = { others: 0, self: 0, gap: 0 }, total = 0, n = {};
-  [5, 4, 3, 2, 1].forEach(function (p) { rows[p] = { others: 0, self: 0, gap: 0, all: 0, n: 0 }; });
-  items.forEach(function (x) {
-    if (!(x.h > 0)) return;
-    var r = rows[x.t.priority] || rows[3], k = whoKey(x.t);
-    r[k] += x.h; r.all += x.h; tot[k] += x.h; total += x.h;
-    if (!n[x.t.id]) { n[x.t.id] = 1; r.n++; }
-  });
-  if (!total) return '<p class="muted" style="margin:8px 0 0">この期間のタスクはありません</p>';
-  var max = Math.max.apply(null, [5, 4, 3, 2, 1].map(function (p) { return rows[p].all; }));
-  function seg(k, v, w, label) {
-    return '<i class="sg w-' + k + '" style="flex:' + v + '" title="' + label + '：' + fmtH(v) + '"><span class="sr">' + label + ' ' + fmtH(v) + '</span></i>';
-  }
-  // 全体の割合
-  var h = '<div class="ctotal"><b>' + fmtH(total) + '</b><span class="muted">合計</span></div><div class="stack big" role="img" aria-label="進め方の内訳">';
-  WHO_DEF.forEach(function (d) { if (tot[d[0]]) h += seg(d[0], tot[d[0]], 0, d[1]); });
-  h += '</div><div class="clegend">';
-  WHO_DEF.forEach(function (d) {
-    h += '<span class="' + (tot[d[0]] ? '' : 'zero') + '"><i class="w-' + d[0] + '"></i>' + d[1] + '<b>' + fmtH(tot[d[0]]) + '</b></span>';
-  });
-  h += '</div><div class="clabel" style="margin-top:14px">優先度別</div>';
-  // 優先度ごとの棒
-  [5, 4, 3, 2, 1].forEach(function (p) {
-    var r = rows[p];
-    if (!r.all) return;
-    h += '<div class="crow">' + priBadge(p) + '<div class="ctrack"><div class="stack" style="width:' + Math.max(4, r.all / max * 100) + '%">';
-    WHO_DEF.forEach(function (d) { if (r[d[0]]) h += seg(d[0], r[d[0]], 0, PRI_LABEL[p] + '・' + d[2]); });
-    h += '</div></div><div class="cval"><b>' + fmtH(r.all) + '</b><span class="muted">' + r.n + '件</span></div></div>';
-  });
-  // 数字で見る
-  h += '<details class="ctable"><summary>数字で見る</summary><table><tr><th>優先度</th>';
-  WHO_DEF.forEach(function (d) { h += '<th>' + d[2] + '</th>'; });
-  h += '<th>計</th></tr>';
-  [5, 4, 3, 2, 1].forEach(function (p) {
-    var r = rows[p]; if (!r.all) return;
-    h += '<tr><td>' + PRI_LABEL[p] + '</td>';
-    WHO_DEF.forEach(function (d) { h += '<td>' + (r[d[0]] ? fmtH(r[d[0]]) : '—') + '</td>'; });
-    h += '<td><b>' + fmtH(r.all) + '</b></td></tr>';
-  });
-  h += '<tr><td>計</td>';
-  WHO_DEF.forEach(function (d) { h += '<td>' + fmtH(tot[d[0]]) + '</td>'; });
-  return h + '<td><b>' + fmtH(total) + '</b></td></tr></table></details>';
-}
 /** 期間を選んで、その期間にやる予定のタスク量を集める */
-function scopeItems(scope) {
-  if (scope === 'all') return M.openLeaves().filter(function (t) { return !t.temp; }).map(function (t) { return { t: t, h: t.estimate }; });
-  var P = planNow(), from = S.today, to = S.today;
-  if (scope === 'tomorrow') { from = to = addDays(S.today, 1); }
-  if (scope === 'week') to = addDays(S.today, 6);
-  var out = [];
-  P.days.forEach(function (d) { if (d.date >= from && d.date <= to) d.items.forEach(function (x) { out.push({ t: x.t, h: x.h }); }); });
-  return out;
-}
-function chartCard() {
-  var sc = [['today', '今日'], ['tomorrow', '明日'], ['week', '7日間'], ['all', '残り全部']];
-  var h = '<div class="card"><div class="logtotal"><b style="font-size:15px">タスク量の内訳</b></div><div class="chips" style="margin-top:8px">';
-  sc.forEach(function (x) { h += '<button class="chip' + (chartScope === x[0] ? ' on' : '') + '" onclick="chartScope=\'' + x[0] + '\';render()">' + x[1] + '</button>'; });
-  h += '</div>' + taskChart(scopeItems(chartScope));
-  if (chartScope !== 'all') h += '<p class="muted" style="font-size:12px;margin:8px 0 0">「やる順」で、この期間に割り振られた時間です</p>';
-  return h + '</div>';
-}
 
 // ---- 負荷 ----
-function viewLoad() {
-  var L = loadTable(M, S.today, todayLeft, S.settings);
-  var h = '';
-  if (L.overdueN) h += '<div class="warn bad">期限切れ ' + L.overdueN + '件（' + fmtH(L.overdue) + '）は「今日」に含めています</div>';
-  if (L.noEstimate) h += '<div class="warn">見積もりが入っていないタスクが ' + L.noEstimate + '件あります。合計が少なく出ています</div>';
-
-  h += '<div class="sum3">';
-  [['今日中', S.today], ['明日まで', addDays(S.today, 1)], ['7日以内', addDays(S.today, 6)]].forEach(function (p) {
-    var need = L.needUntil(p[1]), cap = L.capUntil(p[1]);
-    var cls = need > cap ? 'over' : need > cap * 0.8 ? 'tight' : 'ok';
-    var st = need > cap ? fmtH(round2(need - cap)) + '足りない' : need > cap * 0.8 ? 'ギリギリ' : 'あと' + fmtH(round2(cap - need)) + '空き';
-    h += '<div class="sum"><div class="lb">' + p[0] + '</div><div class="big ' + cls + '">' + bigTime(need) + '</div>'
-      + '<div class="lb">使える ' + fmtH(cap) + '</div><div class="st ' + cls + '">' + st + '</div></div>';
-  });
-  h += '</div>';
-
-  h += chartCard();
-  h += priorityCard();
-
-  h += '<div class="card"><div class="inline"><span>今日あと</span>'
-    + '<input type="number" min="0" step="0.5" value="' + todayLeft + '" onchange="setTodayLeft(this.value)">'
-    + '<span>時間使える</span></div></div>';
-
-  h += '<div class="card"><b>締め切りまでに必要な時間</b>';
-  if (!L.rows.length) {
-    h += '<p class="muted">締め切りのある未完了タスクはありません</p>';
-  } else {
-    h += '<table><tr><th>締め切り</th><th>その日〆</th><th>累計</th><th>使える</th><th>差</th></tr>';
-    L.rows.forEach(function (r) {
-      var cls = r.slack < 0 ? 'over' : r.slack < 1 ? 'tight' : 'ok';
-      h += '<tr><td>' + dayLabel(r.date) + '</td><td>' + fmtH(r.day) + '</td><td>' + fmtH(r.need) + '</td><td>'
-        + fmtH(r.cap) + '</td><td class="' + cls + '">' + (r.slack > 0 ? '+' : '') + fmtH(r.slack) + '</td></tr>';
-    });
-    h += '</table>';
-  }
-  if (L.noDeadline) h += '<p class="muted">締め切りなし：' + fmtH(L.noDeadline) + '</p>';
-  h += '<p class="muted">累計＝その日までに終わらせる必要がある時間。使える＝今日の残り＋その日までの作業可能時間（⚙︎で設定）</p></div>';
-  return h;
-}
 
 /** 優先度ごとの残り時間（まだ終わっていない一番下のタスクの見積もりを合計） */
-function priorityStats() {
-  var w7 = addDays(S.today, 6), st = {};
-  [5, 4, 3, 2, 1].forEach(function (p) { st[p] = { all: 0, today: 0, week: 0, n: 0, noEst: 0 }; });
-  M.openLeaves().forEach(function (t) {
-    if (t.temp) return;
-    var x = st[t.priority] || st[3], e = M.effDeadline(t);
-    x.all += t.estimate; x.n++;
-    if (!t.estimate) x.noEst++;
-    if (e.date && e.date <= S.today) x.today += t.estimate;
-    if (e.date && e.date <= w7) x.week += t.estimate;
-  });
-  return st;
-}
-function priorityCard() {
-  var st = priorityStats(), total = 0, max = 0;
-  [5, 4, 3, 2, 1].forEach(function (p) { total += st[p].all; max = Math.max(max, st[p].all); });
-  var h = '<div class="card"><div class="logtotal"><b style="font-size:15px">優先度別の残り時間</b><span class="muted">合計 ' + fmtH(total) + '</span></div>';
-  if (!total && ![5, 4, 3, 2, 1].some(function (p) { return st[p].n; })) return h + '<p class="muted" style="margin:6px 0 0">未完了のタスクはありません</p></div>';
-  if (total) {
-    h += '<div class="pribar">';
-    [5, 4, 3, 2, 1].forEach(function (p) { if (st[p].all) h += '<i class="q' + p + '" style="flex:' + st[p].all + '"></i>'; });
-    h += '</div>';
-  }
-  [5, 4, 3, 2, 1].forEach(function (p) {
-    var x = st[p];
-    if (!x.n) return;
-    var sub = [];
-    if (x.today) sub.push('今日まで ' + fmtH(x.today));
-    if (x.week) sub.push('7日以内 ' + fmtH(x.week));
-    if (x.noEst) sub.push('<span class="over">見積なし ' + x.noEst + '件</span>');
-    h += '<div class="prirow">' + priBadge(p)
-      + '<div class="main"><div class="lbar q' + p + '"><i style="width:' + (max ? Math.round(x.all / max * 100) : 0) + '%"></i></div>'
-      + (sub.length ? '<div class="muted" style="font-size:12px;margin-top:3px">' + sub.join('　') + '</div>' : '') + '</div>'
-      + '<div class="prinum"><b>' + fmtH(x.all) + '</b><span class="muted">' + x.n + '件</span></div></div>';
-  });
-  var others = M.openLeaves().filter(function (t) { return !t.temp && t.who === 'others'; });
-  if (others.length) h += '<div class="muted" style="margin-top:8px">うち 👥 人に聞く・依頼が必要：' + others.length + '件・' + fmtH(others.reduce(function (s, t) { return s + t.estimate; }, 0)) + '</div>';
-  var gaps = M.openLeaves().filter(function (t) { return !t.temp && t.who === 'gap'; });
-  if (gaps.length) h += '<div class="muted" style="margin-top:4px">うち ⏱ 隙間時間でできる：' + gaps.length + '件・' + fmtH(gaps.reduce(function (s, t) { return s + t.estimate; }, 0)) + '</div>';
-  return h + '</div>';
-}
 
-function setTodayLeft(v) { todayLeft = Math.max(0, parseFloat(v) || 0); PLAN = null; render(); }
 
 // ---- カレンダー ----
-function num(h) { return String(round2(h)); }
 /** メーター用：数字を大きく、「時間」「分」を小さく */
-function bigTime(h) {
-  var t = Math.round(h * 60), hh = Math.floor(t / 60), mm = t % 60;
-  if (!t) return '0<small>分</small>';
-  return (hh ? hh + '<small>時間</small>' : '') + (mm ? mm + '<small>分</small>' : '');
-}
 // ---- Outlookに入れる一覧 ----
 var OUT_DAYS = 14;
 /** これから14日分の、Outlookに入れるものを日ごとにまとめる */
@@ -1962,25 +1613,35 @@ function outlookCounts() {
 // ---- 今週の注力 ----
 function weekMon(d) { var w = (toDate(d).getUTCDay() + 6) % 7; return addDays(d, -w); }
 function md(d) { var dt = toDate(d); return (dt.getUTCMonth() + 1) + '/' + dt.getUTCDate(); }
+var FOCUS_ADD = false, FOCUS_FOLD = lsGet('focus-fold') === '1', CAL_MONTH = lsGet('cal-month') === '1';
+function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+function lsSet(k, v) { try { localStorage.setItem(k, v ? '1' : '0'); } catch (e) {} }
+function foldFocus() { FOCUS_FOLD = !FOCUS_FOLD; lsSet('focus-fold', FOCUS_FOLD); render(); }
 function focusCard() {
   var week = weekMon(S.today), all = S.focusItems || [];
   var list = all.filter(function (x) { return x.week === week; }).sort(function (a, b) { return (a.done ? 1 : 0) - (b.done ? 1 : 0) || a.id - b.id; });
   var left = all.filter(function (x) { return x.week < week && !x.done; });
   var dn = list.filter(function (x) { return x.done; }).length;
-  var h = '<div class="card focuscard"><div class="fhead"><b>⭐ 今週の注力</b><span class="muted">' + md(week) + '〜' + md(addDays(week, 6)) + '</span>'
-    + (list.length ? '<span class="fcount">' + dn + '/' + list.length + ' 達成</span>' : '') + '</div>';
-  if (list.length) h += '<div class="fbar"><i style="width:' + Math.round(dn / list.length * 100) + '%"></i></div>';
-  list.forEach(function (x) {
-    h += '<div class="frow' + (x.done ? ' isdone' : '') + '"><input type="checkbox" class="chk"' + (x.done ? ' checked' : '') + ' onchange="doneFocus(' + x.id + ',this.checked)" aria-label="達成">'
-      + '<div class="main" onclick="editFocus(' + x.id + ')"><div class="nm">' + esc(x.text) + '</div></div></div>';
-  });
-  h += '<div class="fadd"><input id="focusIn" placeholder="今週やりたいことを書く" enterkeyhint="done" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();addFocus()}">'
+  var input = '<div class="fadd"><input id="focusIn" aria-label="今週の注力" placeholder="' + (list.length ? '' : '⭐ 今週の注力') + '" enterkeyhint="done" onkeydown="if(event.key===\'Enter\'&&!event.isComposing){event.preventDefault();addFocus()}">'
     + '<button class="btn" onclick="addFocus()">追加</button></div>';
-  if (left.length) {
-    h += '<details class="fleft"><summary>先週までで残っているもの（' + left.length + '件）</summary>';
+  var h = '<div class="card focuscard">';
+  if (!list.length) h += input;
+  else {
+    h += '<div class="fhead"><button class="ffold" onclick="foldFocus()" aria-expanded="' + !FOCUS_FOLD + '">⭐ 今週の注力<small>' + dn + '/' + list.length + '</small><span>' + (FOCUS_FOLD ? '▾' : '▴') + '</span></button>'
+      + (FOCUS_FOLD ? '' : '<button class="fplus" onclick="FOCUS_ADD=!FOCUS_ADD;render();if(FOCUS_ADD)$(\'focusIn\').focus()" aria-label="注力を追加">＋</button>') + '</div>';
+    if (!FOCUS_FOLD) {
+      list.forEach(function (x) {
+        h += '<div class="frow' + (x.done ? ' isdone' : '') + '"><input type="checkbox" class="chk"' + (x.done ? ' checked' : '') + ' onchange="doneFocus(' + x.id + ',this.checked)" aria-label="達成">'
+          + '<div class="main" onclick="editFocus(' + x.id + ')"><div class="nm">' + esc(x.text) + '</div></div></div>';
+      });
+      if (FOCUS_ADD) h += input;
+    }
+  }
+  if (left.length && !FOCUS_FOLD) {
+    h += '<details class="fleft"><summary>先週までの残り ' + left.length + '</summary>';
     left.forEach(function (x) {
-      h += '<div class="fl"><span>' + esc(x.text) + '</span><button class="mini" onclick="moveFocus(' + x.id + ')">今週も続ける</button>'
-        + '<button class="mini" onclick="doneFocus(' + x.id + ',true)">済にする</button></div>';
+      h += '<div class="fl"><span>' + esc(x.text) + '</span><button class="mini" onclick="moveFocus(' + x.id + ')">今週へ</button>'
+        + '<button class="mini" onclick="doneFocus(' + x.id + ',true)">済</button></div>';
     });
     h += '</details>';
   }
@@ -1989,6 +1650,7 @@ function focusCard() {
 function addFocus() {
   var v = ($('focusIn').value || '').trim();
   if (!v) { $('focusIn').focus(); return; }
+  FOCUS_ADD = true; FOCUS_FOLD = false;
   call('addFocus', [v, weekMon(S.today)], function () { toast('追加しました'); setTimeout(function () { if ($('focusIn')) $('focusIn').focus(); }, 0); });
 }
 function doneFocus(id, v) { call('updateFocus', [id, { done: v }], function () { toast(v ? '達成！' : '未達成に戻しました'); }); }
@@ -2004,12 +1666,7 @@ function saveFocus(id) {
   call('updateFocus', [id, { text: v }], function () { closeModal(); toast('保存しました'); });
 }
 function delFocus(id) { call('deleteFocus', [id], function () { closeModal(); toast('消しました'); }); }
-function outlookSummaryBtn() {
-  var c = outlookCounts();
-  var txt = [c.notYet ? '個別 未' + c.notYet + '件' : '', c.wait + c.bucketWait ? '確認待ち' + (c.wait + c.bucketWait) + '件' : '', c.bucketNotYet ? 'バケット未' + c.bucketNotYet + '日' : ''].filter(Boolean).join('・');
-  return '<button class="outlookbtn" onclick="setTab(\'outlook\')"><b>📅 Outlookに入れる一覧</b><span>' + (txt || '✓ 14日分すべて入っています') + ' ›</span></button>';
-}
-var OUT_VIEW = 'future';
+var OUT_VIEW = 'future', OUT_OPEN = '';
 function viewOutlook() {
   var head = '<button class="backlink" onclick="setTab(\'cal\')">‹ カレンダーに戻る</button>'
     + '<div class="chips" style="margin:0 0 10px"><button class="chip' + (OUT_VIEW === 'future' ? ' on' : '') + '" onclick="OUT_VIEW=\'future\';render()">今日から' + OUT_DAYS + '日</button>'
@@ -2036,13 +1693,14 @@ function viewOutlookFuture() {
         return;
       }
       var st = d.bucketSt;
-      h += '<div class="brow"><button class="bdate" onclick="selDay=\'' + d.date + '\';calMonth=\'' + d.date.slice(0, 7) + '\';setTab(\'cal\')">' + dayLabel(d.date) + '</button>'
+      h += '<div class="brow"><button class="bdate" onclick="OUT_OPEN=OUT_OPEN===\'' + d.date + '\'?\'\':\'' + d.date + '\';render()">' + dayLabel(d.date) + '</button>'
         + '<div class="btrack"><div class="bbar" style="width:' + Math.max(6, d.bucketH / max * 100) + '%"></div></div>'
         + '<div class="bval"><b>' + fmtH(d.bucketH) + '</b><span class="muted">' + d.bucket.length + '件</span></div>'
         + '<button class="schedbtn ' + (st === true ? 'on' : st === 'exported' ? 'exp' : '') + '" onclick="toggleBucket(\'' + d.date + '\')">'
         + (st === true ? '📅<span>入れた</span>' : st === 'exported' ? '📤<span>確認</span>' : '📅<span>未</span>') + '</button></div>';
+      if (OUT_OPEN === d.date) h += '<div class="bopen">' + d.bucket.map(function (x) { return '<div>' + esc(x.t.name) + '<span>' + fmtH(x.h) + '</span></div>'; }).join('')
+        + '<button class="link" onclick="copyBucket(\'' + d.date + '\')">コピー</button></div>';
     });
-    h += '<div class="muted" style="font-size:12px;margin-top:6px">日付を押すと、その日の中身が見られます</div>';
   }
   h += '</div>';
 
@@ -2139,70 +1797,39 @@ function confirmAllWaits() {
   callRaw('confirmExported', [ids], function () { toast('全部「入れた」にしました'); });
 }
 function viewCal() {
-  if (!calMonth) calMonth = S.today.slice(0, 7);
   if (!selDay) selDay = S.today;
-  var P = planNow();
-  var fin = finishMap(P), dayMap = {}, dlMap = {};
-  P.days.forEach(function (d) { dayMap[d.date] = d; });
-  M.openLeaves().forEach(function (t) {
-    var dl = M.effDeadline(t).date;
-    if (dl) (dlMap[dl] = dlMap[dl] || []).push(t);
-  });
-  // 開始日〜締切日の期間があるタスク（親でも子でも、期間を持つタスクそのもの）
+  if (!calMonth) calMonth = selDay.slice(0, 7);
+  var fin = finishMap(planNow()), dlMap = {};
+  M.openLeaves().forEach(function (t) { var dl = M.effDeadline(t).date; if (dl) (dlMap[dl] = dlMap[dl] || []).push(t); });
   var spans = M.tasks.filter(function (t) { return !t.temp && t.startDate && !M.closed(t); }).map(function (t) {
-    return { t: t, from: t.startDate, to: M.effDeadline(t).date || t.startDate };
+    return { from: t.startDate, to: M.effDeadline(t).date || t.startDate };
   });
-  function spansOn(day) { return spans.filter(function (x) { return x.from <= day && day <= x.to; }); }
-  var ctx = { P: P, fin: fin, dayMap: dayMap, dlMap: dlMap, spansOn: spansOn };
-
-  var y = +calMonth.slice(0, 4), m = +calMonth.slice(5, 7);
-  var first = calMonth + '-01';
-  var lastDay = addDays(makeYmd(m === 12 ? y + 1 : y, m === 12 ? 1 : m + 1, 1), -1);
-  var h = '<div class="card cal"><div class="calhead"><button class="icon" onclick="moveMonth(-1)">‹</button>'
-    + '<b>' + y + '年' + m + '月</b><button class="icon" onclick="moveMonth(1)">›</button></div>'
+  var from, to;
+  if (CAL_MONTH) {
+    var y = +calMonth.slice(0, 4), m = +calMonth.slice(5, 7), last = addDays(makeYmd(m === 12 ? y + 1 : y, m === 12 ? 1 : m + 1, 1), -1);
+    from = addDays(calMonth + '-01', -dow(calMonth + '-01')); to = addDays(last, 6 - dow(last));
+  } else { from = addDays(selDay, -dow(selDay)); to = addDays(from, 6); }
+  var ym = CAL_MONTH ? calMonth : selDay.slice(0, 7);
+  var h = '<div class="card cal"><div class="calhead"><button class="cym" onclick="toggleMonth()" aria-expanded="' + CAL_MONTH + '">' + (+ym.slice(5, 7)) + '月<span>' + (CAL_MONTH ? '▴' : '▾') + '</span></button>'
+    + (selDay !== S.today || (CAL_MONTH && calMonth !== S.today.slice(0, 7)) ? '<button class="mini" onclick="selectDay(S.today)">今日</button>' : '')
+    + '<button class="mini" onclick="setTab(\'outlook\')">Outlook</button>'
+    + '<button class="icon" onclick="moveCal(-1)" aria-label="前へ">‹</button><button class="icon" onclick="moveCal(1)" aria-label="次へ">›</button></div>'
     + '<div class="grid wk">' + W.map(function (w, i) { return '<div class="' + (i === 0 ? 'sun' : i === 6 ? 'sat' : '') + '">' + w + '</div>'; }).join('') + '</div><div class="grid">';
-  for (var d = addDays(first, -dow(first)); d <= lastDay || dow(d) !== 0; d = addDays(d, 1)) {
-    var inMonth = d.slice(0, 7) === calMonth, past = d < S.today;
-    var cap = d === S.today ? todayLeft : capOf(d, S.settings);
-    var used = dayMap[d] ? dayMap[d].used : 0;
+  for (var d = from; d <= to; d = addDays(d, 1)) {
     var dls = dlMap[d] || [];
-    var late = dls.some(function (t) { var e = M.effDeadline(t); return past || isPast(e.date, e.time) || fin[t.id] > d; });
-    var cls = 'cell' + (inMonth ? '' : ' other') + (past ? ' past' : '') + (d === S.today ? ' today' : '') + (d === selDay ? ' sel' : '');
-    var c = '<div class="dn' + (dow(d) === 0 ? ' sun' : dow(d) === 6 ? ' sat' : '') + '">' + toDate(d).getUTCDate() + '</div>';
-    if (!past) {
-      if (cap > 0) {
-        var pct = Math.min(100, used / cap * 100);
-        c += '<div class="cbar"><i class="' + (pct >= 99.9 ? 'full' : '') + '" style="width:' + pct + '%"></i></div>'
-          + '<div class="ch">' + fmtHM(used) + '/' + fmtHM(cap) + '</div>';
-      } else {
-        c += '<div class="ch rest">休</div>';
-      }
-    }
-    var sp = spansOn(d);
-    if (sp.length) c += '<div class="cspan">' + sp.slice(0, 2).map(function (x) {
-      return '<i class="' + (x.from === d ? 'st ' : '') + (x.to === d ? 'en' : '') + '"></i>';
-    }).join('') + (sp.length > 2 ? '<em>+' + (sp.length - 2) + '</em>' : '') + '</div>';
-    if (dls.length) c += '<div class="cdl' + (late ? ' late' : '') + '">〆' + dls.length + '</div>';
-    h += '<button class="' + cls + '" onclick="selectDay(\'' + d + '\')">' + c + '</button>';
+    var late = dls.some(function (t) { var e = M.effDeadline(t); return isPast(e.date, e.time) || fin[t.id] > d; });
+    var sp = spans.filter(function (x) { return x.from <= d && d <= x.to; }).slice(0, 2);
+    h += '<button class="cell' + (CAL_MONTH && d.slice(0, 7) !== calMonth ? ' other' : '') + (d < S.today ? ' past' : '') + (d === S.today ? ' today' : '') + (d === selDay ? ' sel' : '')
+      + '" onclick="selectDay(\'' + d + '\')" aria-label="' + shortDate(d) + ' ' + dls.length + '件"><span class="dn' + (dow(d) === 0 ? ' sun' : dow(d) === 6 ? ' sat' : '') + '">' + toDate(d).getUTCDate() + '</span>'
+      + '<span class="cn' + (late ? ' late' : '') + '">' + (dls.length || '') + '</span>'
+      + '<span class="cspan">' + sp.map(function (x) { return '<i class="' + (x.from === d ? 'st ' : '') + (x.to === d ? 'en' : '') + '"></i>'; }).join('') + '</span></button>';
   }
-  h += '</div><div class="legend"><span><i class="lg"></i>やる予定/使える時間（時:分）</span><span class="late">〆n 間に合わない</span><span><i class="lg" style="background:#5B8BD6"></i>期間（開始〜締切）</span><span>〆n 締め切り</span></div></div>';
-  // 今日を見ているときは、今日の分を一番上に出す（月のカレンダーはその下）
-  if (selDay === S.today) return focusCard() + outlookSummaryBtn() + dayDetail(selDay, ctx) + h;
-  return focusCard() + outlookSummaryBtn() + h + dayDetail(selDay, ctx);
+  return h + '</div></div>' + focusCard() + dayList(selDay, fin, dlMap[selDay] || []);
 }
+function toggleMonth() { CAL_MONTH = !CAL_MONTH; lsSet('cal-month', CAL_MONTH); calMonth = selDay.slice(0, 7); render(); }
+function moveCal(n) { if (CAL_MONTH) moveMonth(n); else { selDay = addDays(selDay, 7 * n); calMonth = selDay.slice(0, 7); render(); } }
 
-/**
- * カレンダーでの並び順
- * 1. 締め切りが今日（または過ぎている）もの
- * 2. 重要度（優先度）が高いもの
- * 3. 同じ重要度の中では締め切りが近いもの（時刻まで見る）
- */
-function dueGroup(e) {
-  if (!e.date) return 2;
-  if (isPast(e.date, e.time)) return 0;      // 期限切れ
-  if (e.date === S.today) return 1;          // 今日まで
-  return 2;
-}
+/** カレンダーでの並び順：締め切りの日付 → 優先度 → 人に聞くもの → 時刻 */
 function calOrder(a, b) {
   // 1. 締め切りの日付が早い順（期限切れ → 今日 → 明日…、締め切りなしは最後）
   var ea = M.effDeadline(a), eb = M.effDeadline(b);
@@ -2214,27 +1841,6 @@ function calOrder(a, b) {
   var ta = ea.time || '99:99', tb = eb.time || '99:99';
   if (ta !== tb) return ta < tb ? -1 : 1;
   return a.id - b.id;
-}
-/** 「人に聞く・依頼」と「自分で完結」に分けて並べる。getT で一覧の要素からタスクを取り出し、row で1行を作る */
-function splitWho(list, getT, row) {
-  var ppl = list.filter(function (x) { return getT(x).who === 'others'; });
-  var gap = list.filter(function (x) { return getT(x).who === 'gap'; });
-  var self = list.filter(function (x) { var w = getT(x).who; return w !== 'others' && w !== 'gap'; });
-  function hrs(a) { return fmtH(a.reduce(function (s, x) { return s + (x.h !== undefined ? x.h : getT(x).estimate); }, 0)); }
-  var h = '';
-  if (ppl.length) {
-    h += '<div class="whohead people">👥 人に聞く・依頼（' + ppl.length + '件・' + hrs(ppl) + '）</div>';
-    ppl.forEach(function (x) { h += row(x); });
-  }
-  if (self.length) {
-    h += '<div class="whohead">🙋 自分で完結（' + self.length + '件・' + hrs(self) + '）</div>';
-    self.forEach(function (x) { h += row(x); });
-  }
-  if (gap.length) {
-    h += '<div class="whohead gap">⏱ 隙間時間でできる（' + gap.length + '件・' + hrs(gap) + '）</div>';
-    gap.forEach(function (x) { h += row(x); });
-  }
-  return h;
 }
 function spanPct(from, to, d) {
   var all = (toDate(to) - toDate(from)) / 86400000 + 1, done = (toDate(d) - toDate(from)) / 86400000 + 1;
@@ -2248,222 +1854,68 @@ function stepProg(id, delta) {
   clearTimeout(window._progT);
   window._progT = setTimeout(function () { google.script.run.withSuccessHandler(function (res) { if (res && res.tasks) S = res; }).setProgress(id, v); }, 500);
 }
-/** やる予定の一覧（個別／バケット）を作る */
-function planBlock(items, d) {
-  var h = '';
-      var rowOf = function (x) { return taskLine(x.t, pill(fmtH(x.h) + (x.part ? '（分割）' : '')) + dlPill(x.t, false), x.late ? pill('遅れ', 'late') : ''); };
-      var sumH = function (a) { return fmtH(a.reduce(function (s, x) { return s + x.h; }, 0)); };
-      var singles = items.filter(function (x) { return x.t.mode !== 'bucket'; }), buckets = items.filter(function (x) { return x.t.mode === 'bucket'; });
-      var notYet = singles.filter(function (x) { return !x.t.sched; }), already = singles.filter(function (x) { return x.t.sched === true; });
-      var exported = singles.filter(function (x) { return x.t.sched === 'exported'; });
-      // 📌 個別に予定を入れるもの
-      if (singles.length) {
-        h += '<div class="modebox"><div class="modetitle">📌 個別に予定を入れるもの（' + singles.length + '件・' + sumH(singles) + '）</div>';
-        if (notYet.length) {
-          h += '<div class="schedhead">📅 まだOutlookに入れていない（' + notYet.length + '件・' + sumH(notYet) + '）</div>';
-          h += splitWho(notYet, function (x) { return x.t; }, rowOf);
-        }
-        if (exported.length) {
-          h += '<div class="schedhead exp">📤 書き出し済み・Outlookで確認待ち（' + exported.length + '件）</div>';
-          exported.forEach(function (x) { h += rowOf(x); });
-          h += '<button class="btn sub" style="width:100%;margin-top:6px" onclick="confirmExported(\'' + d + '\')">Outlookで確認した → 全部「入れた」にする</button>';
-        }
-        if (!notYet.length && !exported.length) h += '<div class="schedhead done">✓ すべてOutlookに入れました</div>';
-        if (already.length) {
-          h += '<details class="scheddone"><summary>✓ 予定に入れた（' + already.length + '件・' + sumH(already) + '）</summary>';
-          already.forEach(function (x) { h += rowOf(x); });
-          h += '</details>';
-        }
-        h += '</div>';
-      }
-      // 🗂 バケットでまとめてやるもの
-      if (buckets.length) {
-        var bSt = (S.bucketSched || {})[d], bOn = bSt === true, bExp = bSt === 'exported';
-        h += '<div class="modebox bucket"><div class="modetitle">🗂 バケットでまとめてやるもの</div>'
-          + '<div class="buckettotal"><div><b>' + sumH(buckets) + '</b><span class="muted">' + buckets.length + '件</span></div>'
-          + '<button class="bucketbtn' + (bOn ? ' on' : bExp ? ' exp' : '') + '" onclick="toggleBucket(\'' + d + '\')">' + (bOn ? '✓ 枠をOutlookに入れた' : bExp ? '📤 書き出し済み・確認したら押す' : '📅 この枠をOutlookに入れた？') + '</button></div>'
-          + '<div class="muted" style="font-size:12px;margin:2px 0 4px">' + sumH(buckets) + 'の枠を1つ予定に入れて、その中でまとめて片付けます</div>';
-        h += splitWho(buckets, function (x) { return x.t; }, rowOf);
-        h += '<button class="btn sub" style="width:100%;margin-top:10px" onclick="copyBucket(\'' + d + '\')">バケットの中身をコピー（予定の本文用）</button></div>';
-      }
-  return h;
-}
-var CAL_SIMPLE = (function () { try { return localStorage.getItem('cal-simple') === '1'; } catch (e) { return false; } })();
-function setCalSimple(v) {
-  CAL_SIMPLE = v;
-  try { localStorage.setItem('cal-simple', v ? '1' : '0'); } catch (e) {}
-  render();
-}
-/** まだ終わっていないタスクを全部、締め切りの日付順に並べる */
 function localYmd(iso) { var x = new Date(iso); return isNaN(x) ? '' : x.getFullYear() + '-' + pad(x.getMonth() + 1) + '-' + pad(x.getDate()); }
-function fullDate(d) { var dt = toDate(d); return (dt.getUTCMonth() + 1) + '/' + dt.getUTCDate() + '(' + W[dt.getUTCDay()] + ')'; }
-function simpleDay(d, ctx) {
-  var list = M.openLeaves().filter(function (t) { return !t.temp; }).sort(calOrder);
-  var done = M.tasks.filter(function (t) { return !t.temp && t.done && M.isLeaf(t) && t.doneAt && localYmd(t.doneAt) === S.today; });
-  if (!list.length && !done.length) return '<div class="schedhead done" style="margin-top:10px">✓ 残っているタスクはありません</div>';
-  function rest(t) { return t.estimate * (1 - (t.progress || 0) / 100); }
-  var todayIds = {};
-  (ctx.dayMap[S.today] ? ctx.dayMap[S.today].items : []).forEach(function (x) { todayIds[x.t.id] = 1; });
-  // 日付ごとのグループに分ける
-  var groups = [], gi = {};
-  list.forEach(function (t) {
-    var e = M.effDeadline(t), key, label, cls = '';
-    if (e.date && isPast(e.date, e.time)) { key = 'over'; label = '⚠ 期限切れ'; cls = 'over'; }
-    else if (e.date) { key = e.date; label = (e.date === S.today || e.date === addDays(S.today, 1) ? dayLabel(e.date) + ' ' : '') + fullDate(e.date); cls = e.date === S.today ? 'today' : ''; }
-    else { key = 'none'; label = '締め切りなし'; }
-    if (gi[key] === undefined) { gi[key] = groups.length; groups.push({ label: label, cls: cls, items: [] }); }
-    groups[gi[key]].items.push(t);
-  });
-  var tot = list.reduce(function (s, t) { return s + rest(t); }, 0);
-  var h = '<div class="simplesum">残っているタスク <b>' + list.length + '件</b>・<b>' + fmtH(tot) + '</b>'
-    + (done.length ? '<span class="muted">　今日✓ ' + done.length + '件</span>' : '') + '</div>'
-    + '<div class="muted" style="font-size:12px">締め切りの日付順に全部並べています（同じ日は優先度の高い順）</div>';
-  groups.forEach(function (g) {
-    var gh = g.items.reduce(function (s, t) { return s + rest(t); }, 0);
-    h += '<div class="dgroup ' + g.cls + '"><span>' + g.label + '</span><span>' + g.items.length + '件・' + fmtH(gh) + '</span></div>';
-    g.items.forEach(function (t) {
-      var e = M.effDeadline(t), f = ctx.fin[t.id];
-      var tag = g.cls === 'over' ? '' : (e.date && f && f > e.date) ? pill('時間が足りない', 'late') : '';
-      if (todayIds[t.id]) tag += pill('今日やる', 'okp');
-      h += taskLine(t, pill(fmtH(rest(t))) + (g.cls === 'over' ? dlPill(t, false) : ''), tag);
+/** 選んだ日のタスク。今日を選んでいるときは、残り全部を締め切りの日付順に出す */
+function dayList(d, fin, due) {
+  var isToday = d === S.today, groups = [], gi = {};
+  function put(key, label, t, h) {
+    if (gi[key] === undefined) { gi[key] = groups.length; groups.push({ key: key, label: label, rows: [] }); }
+    groups[gi[key]].rows.push([t, h]);
+  }
+  if (isToday) {
+    M.openLeaves().filter(function (t) { return !t.temp; }).sort(calOrder).forEach(function (t) {
+      var e = M.effDeadline(t);
+      if (!e.date) put('none', '締め切りなし', t, restH(t));
+      else if (isPast(e.date, e.time)) put('over', '期限切れ', t, restH(t));
+      else put(e.date === S.today ? 'today' : e.date, e.date === S.today ? '今日' : e.date === addDays(S.today, 1) ? '明日' : shortDate(e.date), t, restH(t));
     });
+  } else {
+    var seen = {};
+    due.slice().sort(calOrder).forEach(function (t) { seen[t.id] = 1; put(d < S.today ? 'over' : 'due', shortDate(d), t, restH(t)); });
+    var day = planNow().days.filter(function (x) { return x.date === d; })[0];
+    if (day && d > S.today) day.items.slice().sort(function (a, b) { return calOrder(a.t, b.t); }).forEach(function (x) {
+      if (!seen[x.t.id]) { seen[x.t.id] = 1; put('plan', 'やる予定', x.t, x.h); }
+    });
+  }
+  var done = M.tasks.filter(function (t) { return !t.temp && t.done && M.isLeaf(t) && t.doneAt && localYmd(t.doneAt) === d; });
+  var h = '<div class="card daylist" id="daydetail">';
+  if (d > S.today) h += '<button class="mini capbtn" onclick="openCap(\'' + d + '\')">⏱ ' + (capOf(d, S.settings) ? fmtH(capOf(d, S.settings)) : '休み') + '</button>';
+  if (!groups.length) h += '<div class="gh">' + (isToday ? '今日' : shortDate(d)) + '</div><p class="none">なし</p>';
+  groups.forEach(function (g) {
+    h += '<div class="gh ' + g.key + '">' + g.label + '</div>';
+    g.rows.forEach(function (r) { h += dayRow(r[0], r[1], g.key, fin); });
   });
   if (done.length) {
-    h += '<div class="dgroup"><span>✓ 今日終わったもの</span><span>' + done.length + '件</span></div>';
-    done.forEach(function (t) {
-      h += taskLine(t, pill(fmtH(t.estimate)), '').replace('<div class="row', '<div class="row isdone').replace('class="chk"', 'class="chk" checked');
-    });
+    h += '<details class="donebox"><summary>✓ ' + done.length + '</summary>';
+    done.forEach(function (t) { h += '<div class="row done"><input type="checkbox" class="chk" checked onchange="toggleDone(' + t.id + ',this.checked)" aria-label="完了"><div class="main"><div class="nm">' + esc(t.name) + '</div></div></div>'; });
+    h += '</details>';
   }
-  return h;
-}
-function dayDetail(d, ctx) {
-  var past = d < S.today;
-  var dt = toDate(d);
-  var title = (dt.getUTCMonth() + 1) + '月' + dt.getUTCDate() + '日(' + W[dt.getUTCDay()] + ')' + (d === S.today ? '・今日' : '');
-  var h = '<div class="card" id="daydetail"><div class="ddhead"><b>' + title + '</b>'
-    + (d !== S.today ? '<button class="mini" onclick="selectDay(S.today)">今日に戻る</button>' : '<span class="muted" style="font-size:12px">下に月のカレンダーがあります</span>') + '</div>';
-  if (!past) {
-    h += '<div class="viewsw"><button class="' + (CAL_SIMPLE ? 'on' : '') + '" onclick="setCalSimple(true)">☰ 全部を日付順に</button>'
-      + '<button class="' + (CAL_SIMPLE ? '' : 'on') + '" onclick="setCalSimple(false)">🗂 分けて見る</button></div>';
-    if (CAL_SIMPLE) return h + simpleDay(d, ctx) + '</div>';
-  }
-  // 今日の欄の一番上に、期限が過ぎたタスクをすべて出す
-  var overdue = d === S.today ? M.openLeaves().filter(function (t) { var e = M.effDeadline(t); return !t.temp && isPast(e.date, e.time); }).sort(calOrder) : [];
-  var overIds = {};
-  if (overdue.length) {
-    h += '<div class="overdue"><div class="ovhead">⚠ 期限が過ぎています（' + overdue.length + '件・' + fmtH(overdue.reduce(function (s, t) { return s + t.estimate; }, 0)) + '）</div>';
-    overdue.forEach(function (t) { overIds[t.id] = 1; });
-    h += splitWho(overdue, function (t) { return t; }, function (t) { return taskLine(t, pill(fmtH(t.estimate)) + dlPill(t, false), ''); });
-    h += '</div>';
-  }
-  if (d === S.today) {
-    var lateSoon = M.openLeaves().filter(function (t) {
-      var e = M.effDeadline(t);
-      return !t.temp && !overIds[t.id] && e.date && ctx.fin[t.id] && ctx.fin[t.id] > e.date;
-    }).sort(calOrder);
-    if (lateSoon.length) {
-      h += '<div class="overdue warnbox"><div class="ovhead">⚠ このままだと間に合わない見込み（' + lateSoon.length + '件）</div>'
-        + '<div class="muted" style="font-size:12px;margin-bottom:2px">使える時間を増やすか、優先度の低いものの締め切りを見直してください</div>';
-      h += splitWho(lateSoon, function (t) { return t; }, function (t) {
-        var f = ctx.fin[t.id];
-        return taskLine(t, pill(fmtH(t.estimate)) + dlPill(t, false), pill(f === '9999-12-31' ? '入りきらない' : dayLabel(f) + 'に終わる予定', 'late'));
-      });
-      h += '</div>';
-    }
-  }
-  if (!past) {
-    var cap = d === S.today ? todayLeft : capOf(d, S.settings);
-    var o = S.settings.overrides || {};
-    var isOver = Object.prototype.hasOwnProperty.call(o, d);
-    var used = ctx.dayMap[d] ? ctx.dayMap[d].used : 0;
-    var capHtml = '<details class="daychart"><summary>⏱ この日に使える時間を変える（いま ' + (cap > 0 ? estLabel(cap) : '休み') + '）</summary>'
-      + '<div class="stepper"><button class="chip step" onclick="stepCap(\'' + d + '\',-1)">−1時間</button>'
-      + '<button class="chip step" onclick="stepCap(\'' + d + '\',-0.5)">−30分</button>'
-      + '<div class="stepval">' + (cap > 0 ? estLabel(cap) : '休み') + '</div>'
-      + '<button class="chip step" onclick="stepCap(\'' + d + '\',0.5)">＋30分</button>'
-      + '<button class="chip step" onclick="stepCap(\'' + d + '\',1)">＋1時間</button></div>'
-      + '<div class="chips"><button class="chip' + (cap === 0 ? ' on' : '') + '" onclick="setCap(\'' + d + '\',0)">休みにする</button>'
-      + (isOver || (d === S.today && todayLeft !== defaultCap(d, S.settings))
-          ? '<button class="chip" onclick="resetCap(\'' + d + '\')">標準（' + fmtH(defaultCap(d, S.settings)) + '）に戻す</button>'
-          : '<span class="muted" style="align-self:center">標準の時間です（⚙︎で変更）</span>')
-      + '</div></details>';
-    var dayItems = ctx.dayMap[d] ? ctx.dayMap[d].items.map(function (x) { return { t: x.t, h: x.h }; }) : [];
-    var chartHtml = dayItems.length ? '<details class="daychart"><summary>📊 この日のタスク量の内訳</summary>' + taskChart(dayItems) + '</details>' : '';
-    var free = round2(cap - used);
-    h += '<div class="daysum ' + (cap === 0 ? '' : free <= 0 ? 'full' : 'okbg') + '">やる予定 <b>' + fmtH(used) + '</b> ／ 使える <b>' + fmtH(cap) + '</b>'
-      + (cap === 0 ? '' : free > 0 ? '　あと' + fmtH(free) + '空き' : '　いっぱい') + '</div>';
-    var items = (ctx.dayMap[d] ? ctx.dayMap[d].items : []).filter(function (x) { return !overIds[x.t.id]; }).sort(function (a, b) { return calOrder(a.t, b.t); });
-    if (items.length) {
-      var sumH2 = function (a) { return a.reduce(function (s, x) { return s + x.h; }, 0); };
-      if (d === S.today) {
-        // 今日：今日が締め切りのもの と 明日以降のもの（前倒し）を分ける
-        var must = items.filter(function (x) { var e = M.effDeadline(x.t); return e.date && e.date <= S.today; });
-        var ahead = items.filter(function (x) { var e = M.effDeadline(x.t); return !(e.date && e.date <= S.today); });
-        var overH = overdue.reduce(function (s, t) { return s + t.estimate * (1 - (t.progress || 0) / 100); }, 0);
-        var mustN = must.map(function (x) { return x.t.id; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).length + overdue.length;
-        h += '<div class="todaybox"><div class="tlabel">今日中にやること</div><div class="tbig"><b>' + fmtH(sumH2(must) + overH) + '</b><span>' + mustN + '件</span></div>'
-          + '<div class="muted" style="font-size:12px">' + (overdue.length ? '期限切れ ' + overdue.length + '件を含みます・' : '') + (ahead.length ? '余裕があれば前倒し ' + fmtH(sumH2(ahead)) : '前倒しできるものはありません') + '</div></div>';
-        if (must.length) {
-          h += '<div class="clabel">🔴 今日が締め切り（' + must.length + '件・' + fmtH(sumH2(must)) + '）</div>' + planBlock(must, d);
-        } else if (!overdue.length) {
-          h += '<div class="schedhead done" style="margin-top:10px">✓ 今日が締め切りのタスクはありません</div>';
-        }
-        if (ahead.length) {
-          h += '<details class="ahead"><summary>⏩ 余裕があれば前倒し：明日以降の締め切り（' + ahead.length + '件・' + fmtH(sumH2(ahead)) + '）</summary>' + planBlock(ahead, d) + '</details>';
-        }
-      } else {
-        h += '<div class="clabel">この日にやる予定</div>' + planBlock(items, d);
-      }
-      var notYetAll = items.filter(function (x) { return x.t.mode !== 'bucket' && !x.t.sched; }).map(function (x) { return x.t.id; }).filter(function (v, i, a) { return a.indexOf(v) === i; });
-      var hasBucket = items.some(function (x) { return x.t.mode === 'bucket'; });
-      var needExport = notYetAll.length + (hasBucket && !(S.bucketSched || {})[d] ? 1 : 0);
-      if (needExport) h += '<button class="btn exportbtn" onclick="openExport(\'' + d + '\')">📤 まだ入れていない予定をOutlook用に書き出す（' + needExport + '件）</button>';
-    }
-  }
-  if (!past) h += chartHtml + capHtml;   // 時間の調整とグラフは、タスクの一覧の下に
-  var sps = ctx.spansOn(d);
-  if (sps.length) {
-    h += '<div class="clabel">📆 期間中のタスク（' + sps.length + '件）</div>';
-    sps.forEach(function (x) {
-      var t = x.t, pr = t.progress || 0;
-      var total = M.isLeaf(t) ? t.estimate * (1 - pr / 100) : M.hours(t, true);
-      var daysLeft = Math.round((toDate(x.to) - toDate(d)) / 86400000);
-      var expect = spanPct(x.from, x.to, d), ok = pr >= expect - 10;
-      h += '<div class="spanrow">'
-        + '<div class="spanhead" onclick="' + (M.isLeaf(t) ? 'openEdit(' + t.id + ')' : 'showFamily(' + t.id + ')') + '"><div class="nm">' + esc(t.name) + '</div>'
-        + '<div class="meta">' + spanPill(t) + pill('残り ' + fmtH(total))
-        + pill(daysLeft > 0 ? '締切まであと' + daysLeft + '日' : '今日が締切', daysLeft > 0 ? '' : 'soon') + '</div></div>'
-        + '<div class="progline"><div class="progbar"><i style="width:' + pr + '%"></i><b style="left:' + expect + '%" title="予定どおりなら"></b></div>'
-        + '<span class="prognum">' + pr + '%</span></div>'
-        + '<div class="progctl"><button class="chip step" onclick="stepProg(' + t.id + ',-10)">−10%</button>'
-        + '<span class="muted">予定どおりなら ' + expect + '%</span>'
-        + '<span class="pill ' + (pr >= 100 ? 'good' : ok ? 'good' : 'soon') + '">' + (pr >= 100 ? '完了' : ok ? '順調' : '遅れ気味') + '</span>'
-        + '<button class="chip step" onclick="stepProg(' + t.id + ',10)">＋10%</button></div></div>';
-    });
-  }
-  var dls = d === S.today ? [] : (ctx.dlMap[d] || []).slice().sort(calOrder);
-  function lateOf(t) { var e = M.effDeadline(t); return past || isPast(e.date, e.time) || ctx.fin[t.id] > d; }
-  if (dls.length) {
-    var lateN = dls.filter(lateOf).length;
-    var total = round2(dls.reduce(function (s, t) { return s + t.estimate; }, 0));
-    h += '<div class="clabel">この日が締め切り（' + dls.length + '件・' + fmtH(total) + '）</div>'
-      + '<div class="verdict ' + (lateN ? 'ng' : 'good') + '">'
-      + (past ? '✗ 期限が過ぎています'
-              : lateN ? '✗ ' + lateN + '件が間に合わない見込みです。使える時間を増やすか、締め切り・優先度を見直してください'
-                      : '✓ すべて間に合う見込みです') + '</div>';
-    h += splitWho(dls, function (t) { return t; }, function (t) {
-      var f = ctx.fin[t.id], st;
-      var et = M.effDeadline(t);
-      if (past || isPast(et.date, et.time)) st = pill('期限切れ', 'late');
-      else if (!f) st = '';
-      else if (f > d) st = pill(f === '9999-12-31' ? '入りきらない' : dayLabel(f) + 'に終わる予定', 'late');
-      else st = pill(dayLabel(f) + 'に終わる予定', 'good');
-      return taskLine(t, pill(fmtH(t.estimate)) + dlPill(t, false), st);
-    });
-  }
-  if (past && !dls.length) h += '<p class="muted">過ぎた日です</p>';
-  if (!past && !dls.length && !(ctx.dayMap[d] && ctx.dayMap[d].items.length)) h += '<p class="muted">この日の予定・締め切りはありません</p>';
   return h + '</div>';
+}
+function dayRow(t, h, key, fin) {
+  var e = M.effDeadline(t), path = M.path(t), late = key !== 'over' && e.date && fin[t.id] > e.date;
+  var right = (key === 'over' && e.date < S.today ? '<em class="late">' + md(e.date) + '</em>' : '') + (e.time ? '<em class="' + (key === 'over' ? 'late' : 'tm') + '">' + e.time.replace(/^0/, '') + '</em>' : '')
+    + (late ? '<em class="late">間に合わない</em>' : '')
+    + (t.who === 'others' ? '<span title="人に聞く">👥</span>' : t.who === 'gap' ? '<span title="隙間時間">⏱</span>' : '') + (h ? '<span>' + fmtH(h) + '</span>' : '');
+  return '<div class="row p' + t.priority + '"><input type="checkbox" class="chk" onchange="toggleDone(' + t.id + ',this.checked)" aria-label="完了（優先度 ' + PRI_LABEL[t.priority] + '）">'
+    + '<div class="main" onclick="openEdit(' + t.id + ')"><div class="nm">' + esc(t.name) + '</div>'
+    + (path ? '<button class="pathtxt" onclick="event.stopPropagation();showFamily(' + t.id + ')">' + esc(path) + '</button>' : '')
+    + (t.startDate ? '<div class="mprog" onclick="event.stopPropagation()"><button onclick="stepProg(' + t.id + ',-10)" aria-label="進捗を減らす">−</button><i><u style="width:' + (t.progress || 0) + '%"></u></i><b>' + (t.progress || 0) + '%</b><button onclick="stepProg(' + t.id + ',10)" aria-label="進捗を増やす">＋</button></div>' : '')
+    + '</div><div class="rt">' + right + '</div></div>';
+}
+/** その日に使える時間を変える */
+function openCap(d) {
+  var cap = d === S.today ? (todayLeft || 0) : capOf(d, S.settings), std = defaultCap(d, S.settings);
+  openPanel('<h3>' + shortDate(d) + ' 使える時間</h3><div class="capset"><button onclick="changeCap(\'' + d + '\',' + round2(cap - 0.5) + ')" aria-label="30分減らす">−</button><b>' + (cap ? fmtH(cap) : '休み') + '</b><button onclick="changeCap(\'' + d + '\',' + round2(cap + 0.5) + ')" aria-label="30分増やす">＋</button></div>'
+    + '<div class="btns"><button class="btn sub" onclick="changeCap(\'' + d + '\',0)">休み</button><button class="btn sub" onclick="changeCap(\'' + d + '\',null)">いつもの ' + fmtH(std) + '</button><button class="btn" onclick="closeModal()">OK</button></div>');
+}
+function changeCap(d, v) {
+  if (v === null) {
+    if (S.settings.overrides) delete S.settings.overrides[d];
+    if (d === S.today) todayLeft = defaultCap(d, S.settings);
+    render(); sendCap(d, null);
+  } else setCap(d, v);
+  openCap(d);
 }
 
 /** 予定（Outlookなど）に入れたかの切り替えボタン */
@@ -2570,20 +2022,17 @@ function toggleSched(id) {
 }
 function taskLine(t, meta, tags) {
   var path = M.path(t);
-  return '<div class="row p' + t.priority + (t.sched === true ? ' scheduled' : '') + '"><input type="checkbox" class="chk" onchange="toggleDone(' + t.id + ',this.checked)" aria-label="完了">'
+  return '<div class="row p' + t.priority + (t.sched === true ? ' scheduled' : '') + '"><input type="checkbox" class="chk" onchange="toggleDone(' + t.id + ',this.checked)" aria-label="完了（優先度 ' + PRI_LABEL[t.priority] + '）">'
     + '<div class="main" onclick="openEdit(' + t.id + ')"><div class="nm">' + esc(t.name) + '</div>'
-    + '<div class="meta">' + priBadge(t.priority) + whoBadge(t) + tags + meta + spanPill(t) + '</div>'
-    + (path ? '<button class="pathlink" onclick="event.stopPropagation();showFamily(' + t.id + ')">' + esc(path) + '<span>全体を見る ›</span></button>' : '')
-    + '</div>' + schedBtn(t) + '</div>';
+    + '<div class="meta">' + tags + meta + whoBadge(t) + '</div>'
+    + (path ? '<button class="pathtxt" onclick="event.stopPropagation();showFamily(' + t.id + ')">' + esc(path) + ' ›</button>' : '')
+    + '</div>' + (tab === 'outlook' ? schedBtn(t) : '') + '</div>';
 }
 
 function selectDay(d) {
   selDay = d;
   if (d.slice(0, 7) !== calMonth) calMonth = d.slice(0, 7);
   render();
-  var el = $('daydetail');
-  if (d === S.today) window.scrollTo(0, 0);
-  else if (el) el.scrollIntoView({ block: 'start' });
 }
 function moveMonth(n) {
   var y = +calMonth.slice(0, 4), m = +calMonth.slice(5, 7) + n;
@@ -2598,16 +2047,6 @@ function setCap(d, v) {
   if (d === S.today) todayLeft = v;
   render();
   sendCap(d, v);
-}
-function stepCap(d, delta) {
-  var cur = d === S.today ? todayLeft : capOf(d, S.settings);
-  setCap(d, cur + delta);
-}
-function resetCap(d) {
-  if (S.settings.overrides) delete S.settings.overrides[d];
-  if (d === S.today) todayLeft = defaultCap(d, S.settings);
-  render();
-  sendCap(d, null);
 }
 /** 連打しても最後の値だけ保存する */
 function sendCap(d, v) {
@@ -2640,8 +2079,8 @@ function viewLog() {
 
   if (isToday) {
     var cur = day.slots[nowK];
-    h += '<div class="card quick"><div class="qlabel">いま（' + nowK.replace(/^0/, '') + '〜）何してる？</div>'
-      + '<div class="qrow"><input id="logNow" type="text" enterkeyhint="done" autocomplete="off" placeholder="' + (cur ? esc(cur.label) : '打ってEnter') + '" onkeydown="if(event.key===\'Enter\'&&!event.isComposing&&event.keyCode!==229){event.preventDefault();logNow(this.value)}">'
+    h += '<div class="card quick">'
+      + '<div class="qrow"><input id="logNow" type="text" enterkeyhint="done" autocomplete="off" placeholder="' + (cur ? esc(cur.label) : 'いま何してる？') + '" onkeydown="if(event.key===\'Enter\'&&!event.isComposing&&event.keyCode!==229){event.preventDefault();logNow(this.value)}">'
       + '<button class="btn" onclick="logNow($(\'logNow\').value)">記録</button></div>';
     var rec = recentLabels();
     if (rec.length) {
@@ -2761,16 +2200,16 @@ function askWhoList() {
 function viewAsk() {
   var qs = S.questions || [], open = qs.filter(function (q) { return !q.done; }), done = qs.filter(function (q) { return q.done; });
   var who = askWhoList();
-  var h = '<div class="card quick"><div class="qlabel">聞きたいことをメモ</div>'
-    + '<div class="qrow"><input id="askText" type="text" enterkeyhint="done" autocomplete="off" placeholder="聞きたいことを入れてEnter" onkeydown="if(event.key===\'Enter\'&&!event.isComposing&&event.keyCode!==229){event.preventDefault();addAsk()}">'
+  var h = '<div class="card quick">'
+    + '<div class="qrow"><input id="askText" type="text" enterkeyhint="done" autocomplete="off" placeholder="聞きたいこと" onkeydown="if(event.key===\'Enter\'&&!event.isComposing&&event.keyCode!==229){event.preventDefault();addAsk()}">'
     + '<button class="btn" onclick="addAsk()">追加</button></div>'
-    + '<div class="whorow"><span class="muted">誰に：</span><div class="chips">'
+    + '<div class="whorow"><div class="chips">'
     + '<button class="chip' + (!AQ.who ? ' on' : '') + '" onclick="setAskWho(\'\')">指定なし</button>';
   who.forEach(function (w, i) { h += '<button class="chip' + (AQ.who === w ? ' on' : '') + '" onclick="setAskWho(window._who[' + i + '])">' + esc(w) + '</button>'; });
   window._who = who;
   h += '<button class="chip" onclick="newAskWho()">＋相手</button></div></div></div>';
 
-  if (!open.length) h += '<div class="card"><p class="muted" style="margin:0">聞きたいことはありません。思いついたら上に入れておきましょう。</p></div>';
+  if (!open.length) h += '<div class="card"><p class="muted" style="margin:0">なし</p></div>';
   // 相手ごとにまとめる
   var groups = {}, order = [];
   open.forEach(function (q) { var k = q.who || ''; if (!groups[k]) { groups[k] = []; order.push(k); } groups[k].push(q); });
@@ -2858,14 +2297,13 @@ function backFromFocus() {
 function viewFocus() {
   var r = M.byId[FOCUS.root];
   if (!r) { FOCUS = null; return viewTree(); }
-  var names = { cal: 'カレンダー', plan: 'やる順', load: '負荷', log: '記録', tree: 'ツリー' };
+  var names = { cal: 'カレンダー', plan: 'やる順', log: '記録', tree: 'ツリー' };
   var all = M.hours(r, false), rest = M.hours(r, true), leaves = M.leaves(r);
   var doneN = leaves.filter(function (l) { return M.closed(l); }).length;
   var h = '<button class="backlink" onclick="backFromFocus()">‹ ' + (names[FOCUS.from] || 'ツリー') + 'に戻る</button>'
-    + '<div class="card famsum"><div class="muted">親タスクの全体</div><b>' + esc(r.name) + '</b>'
-    + '<div class="meta">' + priBadge(r.priority) + dlPill(r, M.closed(r))
-    + pill('完了 ' + doneN + ' / ' + leaves.length + '件') + pill('残り ' + fmtH(rest) + ' / ' + fmtH(all)) + '</div>'
-    + '<div class="progress" style="max-width:none"><i style="width:' + (all ? Math.round((all - rest) / all * 100) : 0) + '%"></i></div>'
+    + '<div class="card famsum"><b>' + esc(r.name) + '</b>'
+    + '<div class="meta">' + dlPill(r, M.closed(r)) + pill('✓ ' + doneN + '/' + leaves.length) + (rest ? pill('残り ' + fmtH(rest)) : '') + '</div>'
+    + '<div class="progress" style="max-width:none"><i style="width:' + (leaves.length ? Math.round(doneN / leaves.length * 100) : 0) + '%"></i></div>'
     + (r.purpose || r.goal ? goalView(r) : '') + '</div>'
     + '<div class="card group">' + treeRow(r, 0) + '</div>';
   return h;
@@ -2916,9 +2354,9 @@ function treeList() {
   window._laterCount = laterCount;
   var h = '';
   if (SR) h += '<p class="muted" style="margin:0 4px 10px">' + (SR.count ? SR.count + '件見つかりました（完了したものも含みます）' : '「' + esc(query) + '」を含むタスクはありません') + '</p>';
-  else if (!roots.length) h += '<div class="card"><p class="muted">タスクはまだありません。右下の＋から追加できます。</p></div>';
+  else if (!roots.length) h += '<div class="card"><p class="muted">なし</p></div>';
   roots.forEach(function (t) { h += '<div class="card group">' + treeRow(t, 0) + '</div>'; });
-  if (!SR) h += '<label class="showdone"><input type="checkbox" class="chk" ' + (showDone ? 'checked' : '') + ' onchange="showDone=this.checked;render()">完了したものも表示</label>';
+  if (!SR) h += '<label class="showdone"><input type="checkbox" class="chk" ' + (showDone ? 'checked' : '') + ' onchange="showDone=this.checked;render()">完了も表示</label>';
   return h;
 }
 
@@ -2934,15 +2372,13 @@ function treeRow(t, depth) {
   if (t.parentId === null && (t.purpose || t.goal)) meta.push('<span class="tag" title="目的・ゴールあり">🎯</span>');
   if (t.recurId) meta.push('<span class="tag">🔁' + (depth === 0 && !done && (window._laterCount || {})[t.recurId] ? ' ほか' + window._laterCount[t.recurId] + '回' : '') + '</span>');
   if (leaf) {
-    meta.push(t.estimate ? pill(fmtH(t.estimate)) : pill('見積なし', 'late'));
+    if (t.estimate) meta.push(pill(fmtH(t.estimate)));
     if (ACT[t.id]) meta.push(pill('実績 ' + fmtH(ACT[t.id]), ACT[t.id] > t.estimate && t.estimate ? 'soon' : 'good'));
   }
-  else meta.push(pill('残り ' + fmtH(M.hours(t, true)) + ' / ' + fmtH(M.hours(t, false))));
+  else if (M.hours(t, true)) meta.push(pill('残り ' + fmtH(M.hours(t, true))));
   if (M.effDeadline(t).own) meta.push(dlPill(t, done));
-  meta.push(priBadge(t.priority));
   meta.push(whoBadge(t));
   if (t.startDate) meta.push(spanPill(t));
-  if (t.mode === 'bucket') meta.push('<span class="pill bucketpill">🗂 バケット</span>');
   var progress = '';
   if (!leaf) {
     var all = M.hours(t, false), rest = M.hours(t, true);
@@ -2953,7 +2389,7 @@ function treeRow(t, depth) {
   var lvIdx = LV.indexOf(t.level);
   var h = '<div id="row-' + t.id + '" class="row p' + t.priority + ' lv' + depth + (depth ? ' child' : '') + (done ? ' done' : '') + (isTarget ? ' target' : '') + '" ' + indent + '>'
     + (leaf ? '<span class="caret"></span>' : '<button class="caret" onclick="toggleFold(' + t.id + ')" aria-label="開く・閉じる">' + (isOpen ? '▼' : '▶') + '</button>')
-    + '<input type="checkbox" class="chk" ' + (done ? 'checked' : '') + ' onchange="toggleDone(' + t.id + ',this.checked)" aria-label="完了">'
+    + '<input type="checkbox" class="chk" ' + (done ? 'checked' : '') + ' onchange="toggleDone(' + t.id + ',this.checked)" aria-label="完了（優先度 ' + PRI_LABEL[t.priority] + '）">'
     + '<div class="main" onclick="openEdit(' + t.id + ')"><div class="nm">' + (SR && SR.hit[t.id] ? markName(t.name) : esc(t.name)) + '</div><div class="meta">' + meta.join('') + '</div>' + progress + '</div>'
     + (lvIdx < 2 && !done ? '<button class="mini' + (isTarget ? ' on' : '') + '" onclick="openComposer(' + t.id + ')">＋' + LV[lvIdx + 1] + '</button>' : '')
     + '</div>';
@@ -2969,7 +2405,7 @@ function toggleDone(id, v) { if (id < 0) return; call('setDone', [id, v], functi
 // ---- やる順 ----
 function viewPlan() {
   var P = planNow();
-  var h = '<p class="muted" style="margin:0 0 10px">締め切りが近い順・優先度が高い順に、1日に使える時間へ自動で並べた目安です。Outlookに入れるときの下書きにどうぞ。</p>';
+  var h = '';
   if (!P.days.length) return h + '<div class="card muted">未完了のタスクはありません</div>';
   P.days.forEach(function (d, i) {
     var pct = d.cap ? Math.min(100, d.used / d.cap * 100) : 100;
@@ -2978,10 +2414,9 @@ function viewPlan() {
       + '<button class="mini" onclick="copyDay(' + i + ')">コピー</button></span></div>'
       + '<div class="bar"><i style="width:' + pct + '%"></i></div>';
     d.items.forEach(function (x) {
-      var tags = (x.late ? pill('〆に間に合わない', 'late') : '')
-        + (x.part ? pill('分割', 'info') : '')
-        + (x.t.estimate ? '' : pill('見積なし', 'late'));
-      h += taskLine(x.t, pill(fmtH(x.h)) + dlPill(x.t, false), tags);
+      var tags = (x.late && !isPast(M.effDeadline(x.t).date, M.effDeadline(x.t).time) ? pill('間に合わない', 'late') : '')
+        + (x.part ? pill('分割', 'info') : '');
+      h += taskLine(x.t, (x.h ? pill(fmtH(x.h)) : '') + dlPill(x.t, false), tags);
     });
     h += '</div>';
   });
@@ -3065,39 +2500,29 @@ function saveAdd() {
 function openEdit(id) {
   var t = M.byId[id]; if (!t || t.temp) return;
   var leaf = M.isLeaf(t), inh = M.effDeadline(t);
-  var pri = [5, 4, 3, 2, 1].map(function (n) { return '<option value="' + n + '"' + (n === t.priority ? ' selected' : '') + '>' + PRI_LABEL[n] + '</option>'; }).join('');
-  openPanel('<h3>タスクを編集</h3>'
-    + (M.path(t) ? '<button class="pathlink" onclick="closeModal();showFamily(' + id + ')">' + esc(M.path(t)) + '<span>全体を見る ›</span></button>' : '')
-    + '<label>タスク名</label><input id="eName" value="' + esc(t.name) + '">'
-    + '<label>見積もり（分）</label>'
-    + (leaf ? '<input id="eEst" type="number" min="0" step="5" inputmode="numeric" value="' + Math.round(t.estimate * 60) + '">'
-            : '<input id="eEst" type="hidden" value="' + Math.round(t.estimate * 60) + '"><div class="muted">下のタスクの合計：' + fmtH(M.hours(t, false)) + '</div>')
-    + '<label>優先度</label><select id="ePri">' + pri + '</select>'
-    + (t.parentId === null ? '<details class="goaledit"' + (t.purpose || t.goal ? ' open' : '') + '><summary>🎯 目的・ゴール（任意）</summary>'
-      + '<label>🎯 目的（なぜやる？）</label><textarea id="ePurpose" rows="2">' + esc(t.purpose || '') + '</textarea>'
-      + '<label>🏁 目標・ゴールイメージ（どうなったら完了？）</label><textarea id="eGoal" rows="2">' + esc(t.goal || '') + '</textarea></details>' : '')
-    + '<div class="clabel">予定への入れ方</div><div class="chips" id="eModeChips">'
-    + '<button class="chip modechip' + (t.mode !== 'bucket' ? ' on' : '') + '" data-m="single" onclick="pickEMode(this)">📌 個別に予定を入れる</button>'
-    + '<button class="chip modechip bucket' + (t.mode === 'bucket' ? ' on' : '') + '" data-m="bucket" onclick="pickEMode(this)">🗂 バケットでまとめてやる</button></div>'
-    + '<label class="showdone" style="margin:12px 0 0"><input type="checkbox" class="chk" id="eSched" ' + (t.sched === true ? 'checked' : '') + '>📅 Outlookに入れたのを確認した（個別のとき）</label>'
-    + '<div class="clabel">進め方</div><div class="chips" id="eWhoChips">'
-    + '<button class="chip whochip' + (t.who !== 'others' && t.who !== 'gap' ? ' on' : '') + '" data-w="self" onclick="pickEWho(this)">🙋 自分で完結</button>'
-    + '<button class="chip whochip people' + (t.who === 'others' ? ' on' : '') + '" data-w="others" onclick="pickEWho(this)">👥 人に聞く・依頼</button>'
-    + '<button class="chip whochip gap' + (t.who === 'gap' ? ' on' : '') + '" data-w="gap" onclick="pickEWho(this)">⏱ 隙間時間でできる</button></div>'
-    + '<label>締め切り</label><div class="dateline" style="margin-top:0"><input id="eDl" type="date" class="dateinput" value="' + esc(t.deadline) + '">'
-    + '<input id="eTm" type="time" class="dateinput" style="max-width:130px" value="' + esc(t.deadlineTime || '') + '"></div>'
-    + '<div class="muted" style="margin-top:4px">時刻は空欄でもOKです</div>'
-    + '<label>開始日（何日かかけてやるとき・空欄でもOK）</label><input id="eSt" type="date" class="dateinput" value="' + esc(t.startDate || '') + '">'
-    + '<label>進捗（％・開始日があるとき）</label><input id="ePr" type="number" min="0" max="100" step="10" inputmode="numeric" class="dateinput" style="max-width:120px" value="' + (t.progress || 0) + '">'
-    + (!t.deadline && inh.date ? '<div class="muted">空欄のときは上の締切（' + dayLabel(inh.date) + '）を使います</div>' : '')
+  function g(id, list, cur) { return '<div class="segs" id="' + id + '">' + list.map(function (x) { return '<button class="seg ' + (x[2] || '') + (x[0] === cur ? ' on' : '') + '" data-v="' + x[0] + '" onclick="pickSeg(this)">' + x[1] + '</button>'; }).join('') + '</div>'; }
+  openPanel('<div class="ehead"><input id="eName" aria-label="タスク名" value="' + esc(t.name) + '"><button class="xbtn" onclick="closeModal()" aria-label="閉じる">✕</button></div>'
+    + (M.path(t) ? '<button class="pathtxt" onclick="closeModal();showFamily(' + id + ')">' + esc(M.path(t)) + ' ›</button>' : '')
+    + '<div class="clabel">締め切り' + (!t.deadline && inh.date ? '<b>親と同じ ' + shortDate(inh.date) + '</b>' : '') + '</div><div class="dateline"><input id="eDl" type="date" aria-label="締め切りの日付" value="' + esc(t.deadline) + '"><input id="eTm" type="time" aria-label="締め切りの時刻" value="' + esc(t.deadlineTime || '') + '"></div>'
+    + '<div class="clabel">優先度</div>' + g('ePri', PRI_OPTS, t.priority)
+    + '<div class="clabel">進め方</div>' + g('eWhoChips', WHO_OPTS, t.who === 'others' || t.who === 'gap' ? t.who : 'self')
+    + '<details class="emore"><summary>くわしく</summary>'
+    + (leaf ? '<label class="mline">かかる時間<input id="eEst" type="number" min="0" step="5" inputmode="numeric" value="' + Math.round(t.estimate * 60) + '">分</label>'
+            : '<input id="eEst" type="hidden" value="' + Math.round(t.estimate * 60) + '">')
+    + '<label class="mline">開始日<input id="eSt" type="date" value="' + esc(t.startDate || '') + '"></label>'
+    + '<label class="mline">進捗<input id="ePr" type="number" min="0" max="100" step="10" inputmode="numeric" value="' + (t.progress || 0) + '">%</label>'
+    + '<div class="clabel">Outlookの予定</div>' + g('eModeChips', [['single', '個別に入れる'], ['bucket', 'まとめて1枠']], t.mode === 'bucket' ? 'bucket' : 'single')
+    + '<label class="mline chkline"><input type="checkbox" class="chk" id="eSched" ' + (t.sched === true ? 'checked' : '') + '>Outlookに入れた</label>'
+    + (t.parentId === null ? '<div class="clabel">目的</div><textarea id="ePurpose" rows="2">' + esc(t.purpose || '') + '</textarea><div class="clabel">ゴール</div><textarea id="eGoal" rows="2">' + esc(t.goal || '') + '</textarea>' : '')
+    + '</details>'
     + (t.recurId && ruleOf(t.recurId)
-        ? '<div class="recurnote">🔁 繰り返しの予定です（' + recurWhen(ruleOf(t.recurId)) + '）</div>'
+        ? '<div class="recurnote">🔁 ' + recurWhen(ruleOf(t.recurId)) + '</div>'
           + '<div class="btns"><button class="btn sub" onclick="saveEdit(' + id + ')">この回だけ保存</button>'
-          + '<button class="btn" onclick="saveEditAll(' + id + ')">今後の回もまとめて保存</button></div>'
-          + '<div class="btns"><button class="btn sub" onclick="openRecurEdit(' + t.recurId + ')">繰り返しの設定（曜日など）を変える</button></div>'
-        : '<div class="btns"><button class="btn sub" onclick="closeModal()">やめる</button><button class="btn" onclick="saveEdit(' + id + ')">保存</button></div>')
+          + '<button class="btn" onclick="saveEditAll(' + id + ')">今後も全部保存</button></div>'
+          + '<div class="btns"><button class="btn sub" onclick="openRecurEdit(' + t.recurId + ')">繰り返しを変える</button></div>'
+        : '<div class="btns"><button class="btn" onclick="saveEdit(' + id + ')">保存</button></div>')
     + '<div class="btns">'
-    + (LV.indexOf(t.level) < 2 ? '<button class="btn sub" onclick="openComposer(' + id + ')">＋この下に追加</button>' : '')
+    + (LV.indexOf(t.level) < 2 ? '<button class="btn sub" onclick="openComposer(' + id + ')">＋' + LV[LV.indexOf(t.level) + 1] + 'を追加</button>' : '')
     + '<button class="btn danger" onclick="removeTask(' + id + ')">削除</button></div>');
 }
 // ---- 繰り返しをまとめて編集 ----
@@ -3124,7 +2549,7 @@ function saveEditAll(id) {
   var t = M.byId[id], r = ruleOf(t.recurId), name = $('eName').value.trim();
   if (!name) { toast('タスク名を入れてください'); return; }
   var est = M.isLeaf(t) ? (parseFloat($('eEst').value) || 0) / 60 : r.estimate;
-  call('updateRecurring', [r.id, { name: name, estimate: est, priority: +$('ePri').value, time: $('eTm').value, who: eWho(), mode: eMode(),
+  call('updateRecurring', [r.id, { name: name, estimate: est, priority: +segVal('ePri', 3), time: $('eTm').value, who: eWho(), mode: eMode(),
     type: r.type, dows: r.dows, mday: r.mday }], function () { closeModal(); toast('今後の回もまとめて変更しました'); });
 }
 var RE = null;
@@ -3204,18 +2629,14 @@ function stopRecur(id) {
   if (!confirm('この繰り返しをやめますか？まだ終わっていない今日以降の回も消えます。')) return;
   call('deleteRecurring', [id], function () { closeModal(); toast('繰り返しをやめました'); });
 }
-function pickEWho(b) {
-  Array.prototype.forEach.call(document.querySelectorAll('#eWhoChips .chip'), function (x) { x.classList.toggle('on', x === b); });
-}
-function pickEMode(b) {
-  Array.prototype.forEach.call(document.querySelectorAll('#eModeChips .chip'), function (x) { x.classList.toggle('on', x === b); });
-}
-function eMode() { var b = document.querySelector('#eModeChips .chip.on'); return b ? b.getAttribute('data-m') : 'single'; }
-function eWho() { var b = document.querySelector('#eWhoChips .chip.on'); return b ? b.getAttribute('data-w') : 'self'; }
+function pickSeg(b) { Array.prototype.forEach.call(b.parentNode.children, function (x) { x.classList.toggle('on', x === b); }); }
+function segVal(id, d) { var b = document.querySelector('#' + id + ' .on'); return b ? b.getAttribute('data-v') : d; }
+function eMode() { return segVal('eModeChips', 'single'); }
+function eWho() { return segVal('eWhoChips', 'self'); }
 function saveEdit(id) {
   var name = $('eName').value.trim();
   if (!name) { toast('タスク名を入れてください'); return; }
-  call('updateTask', [id, { name: name, estimate: (parseFloat($('eEst').value) || 0) / 60, priority: +$('ePri').value, deadline: $('eDl').value, deadlineTime: $('eDl').value ? $('eTm').value : '', startDate: $('eSt') ? $('eSt').value : '', progress: Math.max(0, Math.min(100, +$('ePr').value || 0)), who: eWho(), mode: eMode(), purpose: $('ePurpose') ? $('ePurpose').value.trim() : undefined, goal: $('eGoal') ? $('eGoal').value.trim() : undefined, sched: $('eSched').checked ? true : (M.byId[id].sched === 'exported' ? 'exported' : false) }],
+  call('updateTask', [id, { name: name, estimate: (parseFloat($('eEst').value) || 0) / 60, priority: +segVal('ePri', 3), deadline: $('eDl').value, deadlineTime: $('eDl').value ? $('eTm').value : '', startDate: $('eSt') ? $('eSt').value : '', progress: Math.max(0, Math.min(100, +$('ePr').value || 0)), who: eWho(), mode: eMode(), purpose: $('ePurpose') ? $('ePurpose').value.trim() : undefined, goal: $('eGoal') ? $('eGoal').value.trim() : undefined, sched: $('eSched').checked ? true : (M.byId[id].sched === 'exported' ? 'exported' : false) }],
     function () { closeModal(); toast('保存しました'); });
 }
 function removeTask(id) {
@@ -3239,7 +2660,7 @@ function openSettings() {
     + [['auto', '自動（端末に合わせる）'], ['light', '明るい'], ['dark', '暗い']].map(function (x) {
         return '<button class="chip' + (th === x[0] ? ' on' : '') + '" onclick="setTheme(\'' + x[0] + '\')">' + x[1] + '</button>';
       }).join('') + '</div>'
-    + '<h3 style="margin-top:22px">作業に使える時間</h3><p class="muted">負荷の計算と「やる順」の割り振りに使います。会議などを除いた、実際にタスクに使える時間を入れてください。</p>'
+    + '<h3 style="margin-top:22px">作業に使える時間</h3><p class="muted">会議などを除いた、1日の時間</p>'
     + '<label>平日（時間）</label><input id="sWd" type="number" min="0" step="0.5" value="' + S.settings.weekday + '">'
     + '<label>土日（時間）</label><input id="sWe" type="number" min="0" step="0.5" value="' + S.settings.weekend + '">'
     + '<div class="btns"><button class="btn sub" onclick="closeModal()">やめる</button><button class="btn" onclick="saveSettings()">保存</button></div>');
